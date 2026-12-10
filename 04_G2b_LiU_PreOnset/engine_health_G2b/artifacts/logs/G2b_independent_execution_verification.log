@@ -1,0 +1,9 @@
+{
+  "status": "VALIDATION_EXECUTED_PASS",
+  "raw_dataset": "LiU-ICE only",
+  "model_reloads": 4,
+  "threshold_calibrations_recomputed": 16,
+  "per_recording_model_evaluations_recomputed": 244,
+  "source_recordings": 41,
+  "notes": "Full independent rescore of all persisted G2b fold/model/test recording combinations; threshold calibration recalculated from original healthy source segments. Verifies execution reproducibility, not physical diagnosis validity."
+}

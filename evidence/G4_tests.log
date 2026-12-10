@@ -1,0 +1,18 @@
+test_01_n_recordings (test_g4.G4Tests.test_01_n_recordings) ... ok
+test_02_no_time_feature (test_g4.G4Tests.test_02_no_time_feature) ... ok
+test_03_strict_disjoint (test_g4.G4Tests.test_03_strict_disjoint) ... ok
+test_04_leave_magnitude_out (test_g4.G4Tests.test_04_leave_magnitude_out) ... ok
+test_05_not_cross_recording_windows (test_g4.G4Tests.test_05_not_cross_recording_windows) ... ok
+test_06_stability_confirmation_time (test_g4.G4Tests.test_06_stability_confirmation_time) ... ok
+test_07_replayed_all_folds (test_g4.G4Tests.test_07_replayed_all_folds) ... ok
+test_08_only_post_onset_metrics (test_g4.G4Tests.test_08_only_post_onset_metrics) ... ok
+test_09_model_checkpoint_load (test_g4.G4Tests.test_09_model_checkpoint_load) ... ok
+test_10_residual_fit_no_test_recording (test_g4.G4Tests.test_10_residual_fit_no_test_recording) ... ok
+test_11_unknown_threshold_heldout (test_g4.G4Tests.test_11_unknown_threshold_heldout) ... ok
+test_12_source_inventory (test_g4.G4Tests.test_12_source_inventory) ... ok
+test_13_checkpoint_reproduces_recording_vote (test_g4.G4Tests.test_13_checkpoint_reproduces_recording_vote) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.260s
+
+OK

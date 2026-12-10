@@ -1,0 +1,20 @@
+test_41_recordings_38_onsets (test_g2b.ProtocolTests.test_41_recordings_38_onsets) ... ok
+test_calibration_disallows_faults (test_g2b.ProtocolTests.test_calibration_disallows_faults) ... ok
+test_calibration_observed_budget (test_g2b.ProtocolTests.test_calibration_observed_budget) ... ok
+test_delay_distribution_counts_misses (test_g2b.ProtocolTests.test_delay_distribution_counts_misses) ... ok
+test_event_is_recording_local_and_consecutive (test_g2b.ProtocolTests.test_event_is_recording_local_and_consecutive) ... ok
+test_exact_magnitude_partition (test_g2b.ProtocolTests.test_exact_magnitude_partition) ... ok
+test_executed_artifacts_if_present (test_g2b.ProtocolTests.test_executed_artifacts_if_present) ... ok
+test_group_splits_no_source_overlap (test_g2b.ProtocolTests.test_group_splits_no_source_overlap) ... ok
+test_nominal_test_rotations (test_g2b.ProtocolTests.test_nominal_test_rotations) ... ok
+test_poisson_zero_not_zero_upper_bound (test_g2b.ProtocolTests.test_poisson_zero_not_zero_upper_bound) ... ok
+test_postonset_event_correct_delay (test_g2b.ProtocolTests.test_postonset_event_correct_delay) ... ok
+test_preonset_event_not_detected (test_g2b.ProtocolTests.test_preonset_event_not_detected) ... ok
+test_preonset_only (test_g2b.ProtocolTests.test_preonset_only) ... ok
+test_preonset_reject_nominal (test_g2b.ProtocolTests.test_preonset_reject_nominal) ... ok
+test_residual_uses_throttle (test_g2b.ProtocolTests.test_residual_uses_throttle) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.797s
+
+OK

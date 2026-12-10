@@ -1,0 +1,66 @@
+[
+  {
+    "original_location": "artifacts/models/toyota_monitor.joblib",
+    "quarantined_location": "artifacts/models/INVALIDATED_toyota_monitor.joblib",
+    "original_sha256": "f91f0d426176c7b009ae785b18fade2b9127d2dd95f9856afa0ccc87f29656ac",
+    "preserved_sha256": "f91f0d426176c7b009ae785b18fade2b9127d2dd95f9856afa0ccc87f29656ac",
+    "bytes": 1686820,
+    "bytewise_preserved": true
+  },
+  {
+    "original_location": "reports/toyota_metrics.json",
+    "quarantined_location": "reports/INVALIDATED_toyota_metrics.json",
+    "original_sha256": "f15e1d5b3b73f2a219d870bae3520e053019c53d4f54304dc39fd35cdf0e96f2",
+    "preserved_sha256": "f15e1d5b3b73f2a219d870bae3520e053019c53d4f54304dc39fd35cdf0e96f2",
+    "bytes": 4551,
+    "bytewise_preserved": true
+  },
+  {
+    "original_location": "reports/toyota_session_results.csv",
+    "quarantined_location": "reports/INVALIDATED_toyota_session_results.csv",
+    "original_sha256": "c2f2fc758566280e7049a8851a901afe1086caf84dd1631298b90c7fa67fded8",
+    "preserved_sha256": "c2f2fc758566280e7049a8851a901afe1086caf84dd1631298b90c7fa67fded8",
+    "bytes": 1227,
+    "bytewise_preserved": true
+  },
+  {
+    "original_location": "reports/toyota_regime_results.csv",
+    "quarantined_location": "reports/INVALIDATED_toyota_regime_results.csv",
+    "original_sha256": "68b8cfcba170d6debf6751e9518d290ee8e88815b6641752aa5cdd23795a0866",
+    "preserved_sha256": "68b8cfcba170d6debf6751e9518d290ee8e88815b6641752aa5cdd23795a0866",
+    "bytes": 407,
+    "bytewise_preserved": true
+  },
+  {
+    "original_location": "reports/replay_toyota_drive1.csv",
+    "quarantined_location": "reports/INVALIDATED_replay_toyota_drive1.csv",
+    "original_sha256": "2c3b3baa11845453722a5800f2566c718517106532515b8b5f6039e5322e48ed",
+    "preserved_sha256": "2c3b3baa11845453722a5800f2566c718517106532515b8b5f6039e5322e48ed",
+    "bytes": 67428,
+    "bytewise_preserved": true
+  },
+  {
+    "original_location": "reports/replay_toyota_drive1.json",
+    "quarantined_location": "reports/INVALIDATED_replay_toyota_drive1.json",
+    "original_sha256": "3f0bc48a6dea5600b6c4f086652f6bec63b54ef32f6d5abd50663b49876b97e4",
+    "preserved_sha256": "3f0bc48a6dea5600b6c4f086652f6bec63b54ef32f6d5abd50663b49876b97e4",
+    "bytes": 557,
+    "bytewise_preserved": true
+  },
+  {
+    "original_location": "reports/toyota_anomaly_by_regime.png",
+    "quarantined_location": "reports/INVALIDATED_toyota_anomaly_by_regime.png",
+    "original_sha256": "5c0371bd97276b52fe3626cc53c93f74bd981d4c5bb091970ba2d4adc46bd7cb",
+    "preserved_sha256": "5c0371bd97276b52fe3626cc53c93f74bd981d4c5bb091970ba2d4adc46bd7cb",
+    "bytes": 31086,
+    "bytewise_preserved": true
+  },
+  {
+    "original_location": "artifacts/logs/toyota_train.log",
+    "quarantined_location": "artifacts/logs/INVALIDATED_toyota_train.log",
+    "original_sha256": "1f5749898c04e15bb25cae7b166e82e37b989a045404e4b1398c6cc4ec31b9b3",
+    "preserved_sha256": "1f5749898c04e15bb25cae7b166e82e37b989a045404e4b1398c6cc4ec31b9b3",
+    "bytes": 1176,
+    "bytewise_preserved": true
+  }
+]

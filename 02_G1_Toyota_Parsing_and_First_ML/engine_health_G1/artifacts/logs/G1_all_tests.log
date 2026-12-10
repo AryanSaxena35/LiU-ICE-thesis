@@ -1,0 +1,39 @@
+test_41_and_38 (test_integrity.IntegrityTests.test_41_and_38) ... ok
+test_intake_leak_onset (test_integrity.IntegrityTests.test_intake_leak_onset) ... ok
+test_persistence (test_integrity.IntegrityTests.test_persistence) ... ok
+test_split_disjoint (test_integrity.IntegrityTests.test_split_disjoint) ... ok
+test_trivial_baseline (test_integrity.IntegrityTests.test_trivial_baseline) ... ok
+test_leak_alias (test_onset_parser.MetadataParserTests.test_leak_alias) ... ok
+test_missing_or_malformed_onset_rejected (test_onset_parser.MetadataParserTests.test_missing_or_malformed_onset_rejected) ... ok
+test_api_health_models_and_reject_incompatible (test_research_extension.IntegrationTests.test_api_health_models_and_reject_incompatible) ... ok
+test_api_valid_toyota_payload (test_research_extension.IntegrationTests.test_api_valid_toyota_payload) ... ok
+test_fuel_status_not_guessed (test_research_extension.IntegrationTests.test_fuel_status_not_guessed) ... ok
+test_liu_diagnosis_always_experimental (test_research_extension.IntegrationTests.test_liu_diagnosis_always_experimental) ... ok
+test_model_registry_loads_all_three (test_research_extension.IntegrationTests.test_model_registry_loads_all_three) ... ok
+test_read_only_obd_replay_contract (test_research_extension.IntegrationTests.test_read_only_obd_replay_contract) ... ok
+test_toyota_missing_sensor_fails_closed (test_research_extension.IntegrationTests.test_toyota_missing_sensor_fails_closed) ... ok
+test_toyota_nonfinite_rejected (test_research_extension.IntegrationTests.test_toyota_nonfinite_rejected) ... ok
+test_toyota_raw_headers_inference (test_research_extension.IntegrationTests.test_toyota_raw_headers_inference) ... ok
+test_toyota_recording_stratification (test_research_extension.IntegrationTests.test_toyota_recording_stratification) ... ok
+test_ved_known_ice_candidate_allowed_with_disclaimer (test_research_extension.IntegrationTests.test_ved_known_ice_candidate_allowed_with_disclaimer) ... ok
+test_ved_rejects_mismatched_vehicle_id (test_research_extension.IntegrationTests.test_ved_rejects_mismatched_vehicle_id) ... ok
+test_ved_rejects_unknown_vehicle (test_research_extension.IntegrationTests.test_ved_rejects_unknown_vehicle) ... ok
+test_ved_streaming_handles_split_rows (test_research_extension.IntegrationTests.test_ved_streaming_handles_split_rows) ... ok
+test_classical_models_load (test_saved_artifacts.SavedArtifactTests.test_classical_models_load) ... ok
+test_dl_checkpoints_load (test_saved_artifacts.SavedArtifactTests.test_dl_checkpoints_load) ... ok
+test_causal_model_shapes (test_temporal.TemporalTests.test_causal_model_shapes) ... ok
+test_causality (test_temporal.TemporalTests.test_causality) ... ok
+test_no_windows_cross_sessions (test_temporal.TemporalTests.test_no_windows_cross_sessions) ... ok
+test_all_129_csv_headers_are_27_fields (test_toyota_g1.ToyotaG1Regression.test_all_129_csv_headers_are_27_fields) ... ok
+test_corrected_api_inference_uses_new_only (test_toyota_g1.ToyotaG1Regression.test_corrected_api_inference_uses_new_only) ... ok
+test_drive9_raw_columns_restored_no_implicit_index (test_toyota_g1.ToyotaG1Regression.test_drive9_raw_columns_restored_no_implicit_index) ... ok
+test_each_recording_rpm_coolant_voltage_at_least_95percent_valid (test_toyota_g1.ToyotaG1Regression.test_each_recording_rpm_coolant_voltage_at_least_95percent_valid) ... ok
+test_every_csv_row_width_27_or_28_and_disclose_upstream_failures (test_toyota_g1.ToyotaG1Regression.test_every_csv_row_width_27_or_28_and_disclose_upstream_failures) ... ok
+test_old_artifacts_quarantined_and_registry_never_serves_them (test_toyota_g1.ToyotaG1Regression.test_old_artifacts_quarantined_and_registry_never_serves_them) ... ok
+test_same_exact_recording_disjoint_splits (test_toyota_g1.ToyotaG1Regression.test_same_exact_recording_disjoint_splits) ... ok
+test_two_incomplete_source_rows_detected_and_train_imputer_used (test_toyota_g1.ToyotaG1Regression.test_two_incomplete_source_rows_detected_and_train_imputer_used) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 4.921s
+
+OK

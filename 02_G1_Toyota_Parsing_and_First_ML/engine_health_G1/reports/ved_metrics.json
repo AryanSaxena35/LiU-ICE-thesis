@@ -1,0 +1,443 @@
+{
+  "execution_status": "EXECUTED",
+  "weekly_csv_count": 22,
+  "rows_total": 10236957,
+  "category_row_counts": {
+    "ice_fuel_unverified": 6371268,
+    "hybrid": 2370092,
+    "unmatched": 1495370,
+    "explicit_diesel": 227
+  },
+  "weekly": [
+    {
+      "file": "VED_171101_week.csv",
+      "rows": 489414,
+      "ice_candidate_rows": 323615,
+      "category_counts": {
+        "ice_fuel_unverified": 323615,
+        "hybrid": 110630,
+        "unmatched": 55169
+      },
+      "complete_sample_rows": 1971
+    },
+    {
+      "file": "VED_171108_week.csv",
+      "rows": 535198,
+      "ice_candidate_rows": 344755,
+      "category_counts": {
+        "ice_fuel_unverified": 344755,
+        "hybrid": 108445,
+        "unmatched": 81998
+      },
+      "complete_sample_rows": 2128
+    },
+    {
+      "file": "VED_171115_week.csv",
+      "rows": 602092,
+      "ice_candidate_rows": 369009,
+      "category_counts": {
+        "ice_fuel_unverified": 369009,
+        "hybrid": 147612,
+        "unmatched": 85471
+      },
+      "complete_sample_rows": 2616
+    },
+    {
+      "file": "VED_171122_week.csv",
+      "rows": 474329,
+      "ice_candidate_rows": 294642,
+      "category_counts": {
+        "ice_fuel_unverified": 294642,
+        "hybrid": 103177,
+        "unmatched": 76510
+      },
+      "complete_sample_rows": 2033
+    },
+    {
+      "file": "VED_171129_week.csv",
+      "rows": 531856,
+      "ice_candidate_rows": 333513,
+      "category_counts": {
+        "ice_fuel_unverified": 333513,
+        "hybrid": 120518,
+        "unmatched": 77825
+      },
+      "complete_sample_rows": 2063
+    },
+    {
+      "file": "VED_171206_week.csv",
+      "rows": 589154,
+      "ice_candidate_rows": 388666,
+      "category_counts": {
+        "ice_fuel_unverified": 388666,
+        "hybrid": 129611,
+        "unmatched": 70877
+      },
+      "complete_sample_rows": 2640
+    },
+    {
+      "file": "VED_171213_week.csv",
+      "rows": 670084,
+      "ice_candidate_rows": 452921,
+      "category_counts": {
+        "ice_fuel_unverified": 452921,
+        "hybrid": 144412,
+        "unmatched": 72751
+      },
+      "complete_sample_rows": 3136
+    },
+    {
+      "file": "VED_171220_week.csv",
+      "rows": 539468,
+      "ice_candidate_rows": 328648,
+      "category_counts": {
+        "ice_fuel_unverified": 328648,
+        "hybrid": 126626,
+        "unmatched": 84194
+      },
+      "complete_sample_rows": 2218
+    },
+    {
+      "file": "VED_171227_week.csv",
+      "rows": 311927,
+      "ice_candidate_rows": 184693,
+      "category_counts": {
+        "ice_fuel_unverified": 184693,
+        "hybrid": 74845,
+        "unmatched": 52389
+      },
+      "complete_sample_rows": 1188
+    },
+    {
+      "file": "VED_180103_week.csv",
+      "rows": 393498,
+      "ice_candidate_rows": 249135,
+      "category_counts": {
+        "ice_fuel_unverified": 249135,
+        "hybrid": 94041,
+        "unmatched": 50322
+      },
+      "complete_sample_rows": 1775
+    },
+    {
+      "file": "VED_180110_week.csv",
+      "rows": 550780,
+      "ice_candidate_rows": 354911,
+      "category_counts": {
+        "ice_fuel_unverified": 354911,
+        "unmatched": 78263,
+        "hybrid": 117606
+      },
+      "complete_sample_rows": 2376
+    },
+    {
+      "file": "VED_180117_week.csv",
+      "rows": 526771,
+      "ice_candidate_rows": 349878,
+      "category_counts": {
+        "ice_fuel_unverified": 349878,
+        "unmatched": 49567,
+        "hybrid": 127326
+      },
+      "complete_sample_rows": 2364
+    },
+    {
+      "file": "VED_180124_week.csv",
+      "rows": 456757,
+      "ice_candidate_rows": 277280,
+      "category_counts": {
+        "ice_fuel_unverified": 277280,
+        "hybrid": 94104,
+        "unmatched": 85373
+      },
+      "complete_sample_rows": 1622
+    },
+    {
+      "file": "VED_180131_week.csv",
+      "rows": 479522,
+      "ice_candidate_rows": 286129,
+      "category_counts": {
+        "ice_fuel_unverified": 286129,
+        "unmatched": 72811,
+        "hybrid": 120582
+      },
+      "complete_sample_rows": 2000
+    },
+    {
+      "file": "VED_180207_week.csv",
+      "rows": 419846,
+      "ice_candidate_rows": 256032,
+      "category_counts": {
+        "ice_fuel_unverified": 256032,
+        "hybrid": 95937,
+        "unmatched": 67877
+      },
+      "complete_sample_rows": 1587
+    },
+    {
+      "file": "VED_180214_week.csv",
+      "rows": 389642,
+      "ice_candidate_rows": 249175,
+      "category_counts": {
+        "ice_fuel_unverified": 249175,
+        "hybrid": 89141,
+        "unmatched": 51326
+      },
+      "complete_sample_rows": 1642
+    },
+    {
+      "file": "VED_180221_week.csv",
+      "rows": 285924,
+      "ice_candidate_rows": 165405,
+      "category_counts": {
+        "ice_fuel_unverified": 165405,
+        "unmatched": 56012,
+        "hybrid": 64280,
+        "explicit_diesel": 227
+      },
+      "complete_sample_rows": 1092
+    },
+    {
+      "file": "VED_180228_week.csv",
+      "rows": 402041,
+      "ice_candidate_rows": 261744,
+      "category_counts": {
+        "ice_fuel_unverified": 261744,
+        "hybrid": 83467,
+        "unmatched": 56830
+      },
+      "complete_sample_rows": 1667
+    },
+    {
+      "file": "VED_180307_week.csv",
+      "rows": 398405,
+      "ice_candidate_rows": 239692,
+      "category_counts": {
+        "ice_fuel_unverified": 239692,
+        "hybrid": 99849,
+        "unmatched": 58864
+      },
+      "complete_sample_rows": 1696
+    },
+    {
+      "file": "VED_180314_week.csv",
+      "rows": 420510,
+      "ice_candidate_rows": 237466,
+      "category_counts": {
+        "ice_fuel_unverified": 237466,
+        "hybrid": 115030,
+        "unmatched": 68014
+      },
+      "complete_sample_rows": 1596
+    },
+    {
+      "file": "VED_180321_week.csv",
+      "rows": 402133,
+      "ice_candidate_rows": 237008,
+      "category_counts": {
+        "ice_fuel_unverified": 237008,
+        "unmatched": 74392,
+        "hybrid": 90733
+      },
+      "complete_sample_rows": 1570
+    },
+    {
+      "file": "VED_180328_week.csv",
+      "rows": 367606,
+      "ice_candidate_rows": 186951,
+      "category_counts": {
+        "ice_fuel_unverified": 186951,
+        "hybrid": 112120,
+        "unmatched": 68535
+      },
+      "complete_sample_rows": 1258
+    }
+  ],
+  "static_vehicles": 357,
+  "seen_candidate_ice_vehicles": 247,
+  "seen_unmatched_vehicles": 27,
+  "candidate_sensor_coverage": {
+    "Vehicle Speed[km/h]": 0.9998339420033814,
+    "Engine RPM[RPM]": 0.9998339420033814,
+    "MAF[g/sec]": 0.7957530588887487,
+    "Absolute Load[%]": 0.815308820787322
+  },
+  "feature_names": [
+    "Vehicle Speed[km/h]",
+    "Engine RPM[RPM]",
+    "MAF[g/sec]",
+    "Absolute Load[%]"
+  ],
+  "sample_rate": 0.01,
+  "complete_sample_rows": 42238,
+  "vehicle_split": {
+    "train": [
+      8,
+      12,
+      108,
+      120,
+      123,
+      129,
+      130,
+      132,
+      133,
+      135,
+      137,
+      138,
+      139,
+      142,
+      143,
+      147,
+      148,
+      154,
+      157,
+      161,
+      162,
+      172,
+      176,
+      179,
+      190,
+      191,
+      195,
+      199,
+      202,
+      208,
+      209,
+      214,
+      216,
+      222,
+      232,
+      240,
+      244,
+      246,
+      247,
+      254,
+      255,
+      257,
+      260,
+      262,
+      265,
+      268,
+      271,
+      274,
+      276,
+      278,
+      283,
+      285,
+      291,
+      293,
+      297,
+      308,
+      313,
+      319,
+      324,
+      330,
+      333,
+      337,
+      340,
+      345,
+      367,
+      370,
+      380,
+      400,
+      413,
+      426,
+      429,
+      432,
+      433,
+      434,
+      466,
+      472,
+      473,
+      478,
+      480,
+      484,
+      488,
+      490,
+      500,
+      502,
+      503,
+      522,
+      530,
+      531,
+      546,
+      547,
+      557,
+      562,
+      563,
+      571,
+      575,
+      576,
+      577,
+      580,
+      591,
+      596,
+      597,
+      599,
+      600,
+      608,
+      616,
+      618
+    ],
+    "valid": [
+      2,
+      7,
+      116,
+      145,
+      153,
+      159,
+      163,
+      164,
+      167,
+      185,
+      217,
+      230,
+      267,
+      299,
+      359,
+      366,
+      459,
+      463,
+      507,
+      527,
+      533,
+      584,
+      592
+    ],
+    "test": [
+      140,
+      141,
+      149,
+      156,
+      189,
+      248,
+      250,
+      270,
+      273,
+      289,
+      307,
+      312,
+      414,
+      415,
+      416,
+      461,
+      462,
+      465,
+      483,
+      494,
+      504,
+      581,
+      601
+    ]
+  },
+  "test_samples": 8033,
+  "test_flagged_fraction": 0.05029254325905639,
+  "data_archive_sha256": "44d53754fd39e196171ec09f123604375d0248d5c06a97d6695ef0e22a948c61",
+  "limitations": [
+    "ICE does not prove gasoline.",
+    "No ground-truth engine faults: anomaly flags cannot be termed false positives.",
+    "Random 1 percent sampling is not vehicle-balanced.",
+    "Unknown/unmatched VehIds excluded."
+  ],
+  "runtime_seconds": 21.08
+}

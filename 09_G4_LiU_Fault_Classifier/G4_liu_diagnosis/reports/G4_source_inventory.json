@@ -1,0 +1,289 @@
+[
+  {
+    "session": "ftp75city2_NF",
+    "cycle": "ftp75city2",
+    "fault_family": "nominal",
+    "onset_seconds": null,
+    "source_csv": "trainingdata/ftp75city2_NF.csv"
+  },
+  {
+    "session": "ftp75city2_f_pic_085",
+    "cycle": "ftp75city2",
+    "fault_family": "pic",
+    "onset_seconds": 127.9,
+    "source_csv": "trainingdata/ftp75city2_f_pic_085.csv"
+  },
+  {
+    "session": "ftp75city2_f_pic_090",
+    "cycle": "ftp75city2",
+    "fault_family": "pic",
+    "onset_seconds": 128.05,
+    "source_csv": "trainingdata/ftp75city2_f_pic_090.csv"
+  },
+  {
+    "session": "ftp75city2_f_pic_095",
+    "cycle": "ftp75city2",
+    "fault_family": "pic",
+    "onset_seconds": 127.35,
+    "source_csv": "trainingdata/ftp75city2_f_pic_095.csv"
+  },
+  {
+    "session": "ftp75city2_f_pic_105",
+    "cycle": "ftp75city2",
+    "fault_family": "pic",
+    "onset_seconds": 122.7,
+    "source_csv": "trainingdata/ftp75city2_f_pic_105.csv"
+  },
+  {
+    "session": "ftp75city2_f_pic_110",
+    "cycle": "ftp75city2",
+    "fault_family": "pic",
+    "onset_seconds": 122.35,
+    "source_csv": "trainingdata/ftp75city2_f_pic_110.csv"
+  },
+  {
+    "session": "ftp75city2_f_pic_115",
+    "cycle": "ftp75city2",
+    "fault_family": "pic",
+    "onset_seconds": 123.9,
+    "source_csv": "trainingdata/ftp75city2_f_pic_115.csv"
+  },
+  {
+    "session": "ftp75city2_f_pim_085",
+    "cycle": "ftp75city2",
+    "fault_family": "pim",
+    "onset_seconds": 122.85,
+    "source_csv": "trainingdata/ftp75city2_f_pim_085.csv"
+  },
+  {
+    "session": "ftp75city2_f_pim_090",
+    "cycle": "ftp75city2",
+    "fault_family": "pim",
+    "onset_seconds": 123.3,
+    "source_csv": "trainingdata/ftp75city2_f_pim_090.csv"
+  },
+  {
+    "session": "ftp75city2_f_pim_095",
+    "cycle": "ftp75city2",
+    "fault_family": "pim",
+    "onset_seconds": 122.6,
+    "source_csv": "trainingdata/ftp75city2_f_pim_095.csv"
+  },
+  {
+    "session": "ftp75city2_f_pim_105",
+    "cycle": "ftp75city2",
+    "fault_family": "pim",
+    "onset_seconds": 131.75,
+    "source_csv": "trainingdata/ftp75city2_f_pim_105.csv"
+  },
+  {
+    "session": "ftp75city2_f_pim_110",
+    "cycle": "ftp75city2",
+    "fault_family": "pim",
+    "onset_seconds": 123.0,
+    "source_csv": "trainingdata/ftp75city2_f_pim_110.csv"
+  },
+  {
+    "session": "ftp75city2_f_pim_115",
+    "cycle": "ftp75city2",
+    "fault_family": "pim",
+    "onset_seconds": 122.75,
+    "source_csv": "trainingdata/ftp75city2_f_pim_115.csv"
+  },
+  {
+    "session": "ftp75city2_f_waf_085",
+    "cycle": "ftp75city2",
+    "fault_family": "waf",
+    "onset_seconds": 124.15,
+    "source_csv": "trainingdata/ftp75city2_f_waf_085.csv"
+  },
+  {
+    "session": "ftp75city2_f_waf_090",
+    "cycle": "ftp75city2",
+    "fault_family": "waf",
+    "onset_seconds": 125.05,
+    "source_csv": "trainingdata/ftp75city2_f_waf_090.csv"
+  },
+  {
+    "session": "ftp75city2_f_waf_095",
+    "cycle": "ftp75city2",
+    "fault_family": "waf",
+    "onset_seconds": 122.5,
+    "source_csv": "trainingdata/ftp75city2_f_waf_095.csv"
+  },
+  {
+    "session": "ftp75city2_f_waf_105",
+    "cycle": "ftp75city2",
+    "fault_family": "waf",
+    "onset_seconds": 122.9,
+    "source_csv": "trainingdata/ftp75city2_f_waf_105.csv"
+  },
+  {
+    "session": "ftp75city2_f_waf_110",
+    "cycle": "ftp75city2",
+    "fault_family": "waf",
+    "onset_seconds": 122.45,
+    "source_csv": "trainingdata/ftp75city2_f_waf_110.csv"
+  },
+  {
+    "session": "ftp75city2_f_waf_115",
+    "cycle": "ftp75city2",
+    "fault_family": "waf",
+    "onset_seconds": 122.7,
+    "source_csv": "trainingdata/ftp75city2_f_waf_115.csv"
+  },
+  {
+    "session": "wltp_NF",
+    "cycle": "wltp",
+    "fault_family": "nominal",
+    "onset_seconds": null,
+    "source_csv": "trainingdata/wltp_NF.csv"
+  },
+  {
+    "session": "wltp_NF_2",
+    "cycle": "wltp",
+    "fault_family": "nominal",
+    "onset_seconds": null,
+    "source_csv": "trainingdata/wltp_NF_2.csv"
+  },
+  {
+    "session": "wltp_f_iml_4mm",
+    "cycle": "wltp",
+    "fault_family": "iml",
+    "onset_seconds": 118.5,
+    "source_csv": "trainingdata/wltp_f_iml_4mm.csv"
+  },
+  {
+    "session": "wltp_f_iml_6mm",
+    "cycle": "wltp",
+    "fault_family": "iml",
+    "onset_seconds": 117.55,
+    "source_csv": "trainingdata/wltp_f_iml_6mm.csv"
+  },
+  {
+    "session": "wltp_f_pic_085",
+    "cycle": "wltp",
+    "fault_family": "pic",
+    "onset_seconds": 121.7,
+    "source_csv": "trainingdata/wltp_f_pic_085.csv"
+  },
+  {
+    "session": "wltp_f_pic_090",
+    "cycle": "wltp",
+    "fault_family": "pic",
+    "onset_seconds": 122.4,
+    "source_csv": "trainingdata/wltp_f_pic_090.csv"
+  },
+  {
+    "session": "wltp_f_pic_095",
+    "cycle": "wltp",
+    "fault_family": "pic",
+    "onset_seconds": 120.65,
+    "source_csv": "trainingdata/wltp_f_pic_095.csv"
+  },
+  {
+    "session": "wltp_f_pic_105",
+    "cycle": "wltp",
+    "fault_family": "pic",
+    "onset_seconds": 121.85,
+    "source_csv": "trainingdata/wltp_f_pic_105.csv"
+  },
+  {
+    "session": "wltp_f_pic_110",
+    "cycle": "wltp",
+    "fault_family": "pic",
+    "onset_seconds": 122.75,
+    "source_csv": "trainingdata/wltp_f_pic_110.csv"
+  },
+  {
+    "session": "wltp_f_pic_115",
+    "cycle": "wltp",
+    "fault_family": "pic",
+    "onset_seconds": 121.65,
+    "source_csv": "trainingdata/wltp_f_pic_115.csv"
+  },
+  {
+    "session": "wltp_f_pim_085",
+    "cycle": "wltp",
+    "fault_family": "pim",
+    "onset_seconds": 121.55,
+    "source_csv": "trainingdata/wltp_f_pim_085.csv"
+  },
+  {
+    "session": "wltp_f_pim_090",
+    "cycle": "wltp",
+    "fault_family": "pim",
+    "onset_seconds": 190.0,
+    "source_csv": "trainingdata/wltp_f_pim_090.csv"
+  },
+  {
+    "session": "wltp_f_pim_095",
+    "cycle": "wltp",
+    "fault_family": "pim",
+    "onset_seconds": 126.35,
+    "source_csv": "trainingdata/wltp_f_pim_095.csv"
+  },
+  {
+    "session": "wltp_f_pim_105",
+    "cycle": "wltp",
+    "fault_family": "pim",
+    "onset_seconds": 121.9,
+    "source_csv": "trainingdata/wltp_f_pim_105.csv"
+  },
+  {
+    "session": "wltp_f_pim_110",
+    "cycle": "wltp",
+    "fault_family": "pim",
+    "onset_seconds": 124.4,
+    "source_csv": "trainingdata/wltp_f_pim_110.csv"
+  },
+  {
+    "session": "wltp_f_pim_115",
+    "cycle": "wltp",
+    "fault_family": "pim",
+    "onset_seconds": 122.2,
+    "source_csv": "trainingdata/wltp_f_pim_115.csv"
+  },
+  {
+    "session": "wltp_f_waf_085",
+    "cycle": "wltp",
+    "fault_family": "waf",
+    "onset_seconds": 130.25,
+    "source_csv": "trainingdata/wltp_f_waf_085.csv"
+  },
+  {
+    "session": "wltp_f_waf_090",
+    "cycle": "wltp",
+    "fault_family": "waf",
+    "onset_seconds": 121.34,
+    "source_csv": "trainingdata/wltp_f_waf_090.csv"
+  },
+  {
+    "session": "wltp_f_waf_095",
+    "cycle": "wltp",
+    "fault_family": "waf",
+    "onset_seconds": 122.01,
+    "source_csv": "trainingdata/wltp_f_waf_095.csv"
+  },
+  {
+    "session": "wltp_f_waf_105",
+    "cycle": "wltp",
+    "fault_family": "waf",
+    "onset_seconds": 121.71,
+    "source_csv": "trainingdata/wltp_f_waf_105.csv"
+  },
+  {
+    "session": "wltp_f_waf_110",
+    "cycle": "wltp",
+    "fault_family": "waf",
+    "onset_seconds": 121.11,
+    "source_csv": "trainingdata/wltp_f_waf_110.csv"
+  },
+  {
+    "session": "wltp_f_waf_115",
+    "cycle": "wltp",
+    "fault_family": "waf",
+    "onset_seconds": 120.81,
+    "source_csv": "trainingdata/wltp_f_waf_115.csv"
+  }
+]

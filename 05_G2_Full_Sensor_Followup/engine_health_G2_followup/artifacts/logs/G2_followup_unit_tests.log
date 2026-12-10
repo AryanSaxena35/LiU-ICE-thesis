@@ -1,0 +1,15 @@
+test_family_denominators (test_followup.VerifyG2Followup.test_family_denominators) ... ok
+test_healthy_only_threshold_and_budget (test_followup.VerifyG2Followup.test_healthy_only_threshold_and_budget) ... ok
+test_no_prealarm_counted_as_fault (test_followup.VerifyG2Followup.test_no_prealarm_counted_as_fault) ... ok
+test_recordings_disjoint (test_followup.VerifyG2Followup.test_recordings_disjoint) ... ok
+test_residuals_exclude_targets (test_followup.VerifyG2Followup.test_residuals_exclude_targets) ... ok
+test_rf_and_time_baselines_reproduce_g2b (test_followup.VerifyG2Followup.test_rf_and_time_baselines_reproduce_g2b) ... ok
+test_rf_checkpoints_unchanged (test_followup.VerifyG2Followup.test_rf_checkpoints_unchanged) ... ok
+test_source_onsets_if_attached (test_followup.VerifyG2Followup.test_source_onsets_if_attached) ... ok
+test_status_four_folds (test_followup.VerifyG2Followup.test_status_four_folds) ... ok
+test_ten_raw_signal_columns (test_followup.VerifyG2Followup.test_ten_raw_signal_columns) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.211s
+
+OK

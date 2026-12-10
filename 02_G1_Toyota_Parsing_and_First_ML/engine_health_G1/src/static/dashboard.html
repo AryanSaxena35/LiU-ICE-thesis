@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Engine Health — Experimental Replay</title>
+<style>
+:root{font:15px/1.5 system-ui,Segoe UI,sans-serif;color:#172334;background:#f5f7fb}body{max-width:950px;margin:0 auto;padding:30px 20px}main{background:#fff;border:1px solid #d9e0e8;border-radius:16px;padding:24px;box-shadow:0 4px 20px #18284512}h1{margin:0 0 4px;font-size:26px}h2{font-size:16px;margin:25px 0 8px}p{color:#42546b}small{color:#58697b}.notice{background:#fff9ed;border-left:4px solid #a56b19;padding:12px;margin:14px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.stat{border:1px solid #d9e0e8;padding:14px;border-radius:10px}.stat strong{display:block;font-size:23px}label{display:block;font-weight:600;margin:14px 0 5px}input,select,button{font:inherit;padding:9px 10px;border:1px solid #a4b0be;border-radius:8px;max-width:100%}button{border:0;background:#174e88;color:white;cursor:pointer;font-weight:600;margin-top:12px}button:disabled{opacity:.5}pre{background:#f3f6fa;padding:14px;white-space:pre-wrap;overflow:auto;max-height:250px}table{border-collapse:collapse;width:100%;margin-top:10px}th,td{border-bottom:1px solid #e5eaf0;text-align:left;padding:7px}th{background:#f5f7fb}.hidden{display:none}
+</style></head><body><main>
+<h1>Engine Health Research</h1><small>Read-only experimental model replay · Not for vehicle safety decisions</small>
+<div class="notice">Toyota and VED data have no ground-truth mechanical fault labels. LiU-ICE diagnostics apply only to laboratory recordings. A flagged sample does not prove a vehicle fault. No car hardware is connected.</div>
+<form id="f">
+<label for="dataset">Source-specific model</label>
+<select id="dataset"><option value="toyota">Toyota carOBD — anomaly monitoring</option><option value="ved">VED ICE candidate — anomaly monitoring</option><option value="liu">LiU-ICE — laboratory benchmark</option></select>
+<label for="vid">VED vehicle ID (required for VED only)</label><input id="vid" type="number" placeholder="Verified source VehId"/>
+<label for="csv">Upload one CSV recording (header + numeric rows)</label>
+<input id="csv" type="file" accept=".csv,text/csv" required />
+<p><small>The first 2,000 CSV records are used to limit memory. CSV should contain exactly the original dataset sensor column names; no cross-source remapping.</small></p>
+<button id="go" type="submit">Run local model inference</button></form>
+<h2>Replay results</h2><div id="summary" class="grid"></div><pre id="status">Select a recording and run inference.</pre><div id="table"></div>
+</main><script>
+const f=document.getElementById('f'),status=document.getElementById('status');
+const block=(k,v)=>`<div class="stat"><small>${k}</small><strong>${v}</strong></div>`;
+function parseCSV(text){const lines=text.replace(/\r/g,'').trim().split('\n');const header=lines.shift().split(',').map(x=>x.trim().replace(/^"|"$/g,''));const rows=[];
+for(const line of lines.slice(0,2000)){if(!line.trim())continue;const items=line.split(',');if(items.length!==header.length)throw Error('CSV parser only supports simple unquoted numeric columns.');const row={};header.forEach((h,i)=>{const v=Number(items[i]);if(!Number.isFinite(v)||items[i].trim()==='')throw Error('Non-numeric or missing value in '+h);row[h]=v});rows.push(row)}return rows}
+function escapeText(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+f.addEventListener('submit',async e=>{e.preventDefault();document.getElementById('go').disabled=true;try{
+ const file=document.getElementById('csv').files[0];if(!file)throw Error('Select a CSV file.');let text=await file.text();let records=parseCSV(text);if(!records.length)throw Error('No records.');
+ const dataset=document.getElementById('dataset').value;const rawVid=document.getElementById('vid').value;
+ const body={dataset,records};if(dataset==='ved'){if(!rawVid)throw Error('VED vehicle ID is required.');body.vehicle_id=Number(rawVid)}
+ status.textContent='Executing model...';const resp=await fetch('/infer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const payload=await resp.json();if(!resp.ok)throw Error(JSON.stringify(payload));
+ const s=payload.summary;document.getElementById('summary').innerHTML=block('Records',s.samples)+block('Flagged fraction',(100*s.flagged_fraction).toFixed(2)+'%')+block('Distinct persisted events',s.distinct_alarm_events);
+ status.textContent=s.source_scope+'\n'+s.task+'\n'+s.limitations.join('\n');
+ let html='<table><thead><tr><th>Sample index</th><th>Score</th><th>Flag</th><th>Persistent alert</th></tr></thead><tbody>';
+ for(let i=0;i<Math.min(35,payload.predictions.length);i++){const p=payload.predictions[i];html+=`<tr><td>${i}</td><td>${Number(p.score).toFixed(4)}</td><td>${escapeText(p.flag)}</td><td>${escapeText(p.persistent_alert)}</td></tr>`}
+ document.getElementById('table').innerHTML=html+'</tbody></table>';
+}catch(err){status.textContent='Error: '+err.message;document.getElementById('summary').innerHTML='';document.getElementById('table').innerHTML=''}finally{document.getElementById('go').disabled=false}});
+</script></body></html>

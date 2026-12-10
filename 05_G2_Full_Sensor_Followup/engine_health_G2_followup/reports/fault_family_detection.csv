@@ -1,0 +1,76 @@
+fold,model,family,n_fault_recordings,detected,missed,detection_rate,median_delay_seconds_detected_only,all_delays_detected_seconds,event_is_after_source_onset
+LONO_1_ftp75city2_NF,time_only,PIC,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,time_only,PIM,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,time_only,WAF,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,time_only,IML,1,0,1,0.0,,[],True
+LONO_1_ftp75city2_NF,random_forest,PIC,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,random_forest,PIM,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,random_forest,WAF,4,1,3,0.25,530.988476289833,[530.988476289833],True
+LONO_1_ftp75city2_NF,random_forest,IML,1,0,1,0.0,,[],True
+LONO_1_ftp75city2_NF,maf_residual_all_sensors,PIC,4,2,2,0.5,840.5738343044536,"[843.644229712381, 837.5034388965261]",True
+LONO_1_ftp75city2_NF,maf_residual_all_sensors,PIM,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,maf_residual_all_sensors,WAF,4,1,3,0.25,139.65484968573998,[139.65484968573998],True
+LONO_1_ftp75city2_NF,maf_residual_all_sensors,IML,1,0,1,0.0,,[],True
+LONO_1_ftp75city2_NF,pim_residual_all_sensors,PIC,4,1,3,0.25,1418.13608283598,[1418.13608283598],True
+LONO_1_ftp75city2_NF,pim_residual_all_sensors,PIM,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,pim_residual_all_sensors,WAF,4,1,3,0.25,1417.77690610861,[1417.77690610861],True
+LONO_1_ftp75city2_NF,pim_residual_all_sensors,IML,1,0,1,0.0,,[],True
+LONO_1_ftp75city2_NF,maf_pim_combined_residual,PIC,4,1,3,0.25,1418.13608283598,[1418.13608283598],True
+LONO_1_ftp75city2_NF,maf_pim_combined_residual,PIM,4,0,4,0.0,,[],True
+LONO_1_ftp75city2_NF,maf_pim_combined_residual,WAF,4,1,3,0.25,1417.8269048081802,[1417.8269048081802],True
+LONO_1_ftp75city2_NF,maf_pim_combined_residual,IML,1,0,1,0.0,,[],True
+LONO_2_wltp_NF,time_only,PIC,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,time_only,PIM,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,time_only,WAF,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,time_only,IML,1,0,1,0.0,,[],True
+LONO_2_wltp_NF,random_forest,PIC,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,random_forest,PIM,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,random_forest,WAF,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,random_forest,IML,1,0,1,0.0,,[],True
+LONO_2_wltp_NF,maf_residual_all_sensors,PIC,4,2,2,0.5,761.1699896461796,"[684.836540395833, 837.5034388965261]",True
+LONO_2_wltp_NF,maf_residual_all_sensors,PIM,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,maf_residual_all_sensors,WAF,4,1,3,0.25,139.65484968573998,[139.65484968573998],True
+LONO_2_wltp_NF,maf_residual_all_sensors,IML,1,0,1,0.0,,[],True
+LONO_2_wltp_NF,pim_residual_all_sensors,PIC,4,1,3,0.25,1418.13608283598,[1418.13608283598],True
+LONO_2_wltp_NF,pim_residual_all_sensors,PIM,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,pim_residual_all_sensors,WAF,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,pim_residual_all_sensors,IML,1,0,1,0.0,,[],True
+LONO_2_wltp_NF,maf_pim_combined_residual,PIC,4,2,2,0.5,1128.5890250754392,"[1419.62454658214, 837.553503568738]",True
+LONO_2_wltp_NF,maf_pim_combined_residual,PIM,4,0,4,0.0,,[],True
+LONO_2_wltp_NF,maf_pim_combined_residual,WAF,4,1,3,0.25,1417.77690610861,[1417.77690610861],True
+LONO_2_wltp_NF,maf_pim_combined_residual,IML,1,0,1,0.0,,[],True
+LONO_3_wltp_NF_2,time_only,PIC,4,1,3,0.25,1680.93814731712,[1680.93814731712],True
+LONO_3_wltp_NF_2,time_only,PIM,4,2,2,0.5,1680.35462532468,"[1679.2557939464, 1681.45345670296]",True
+LONO_3_wltp_NF_2,time_only,WAF,4,0,4,0.0,,[],True
+LONO_3_wltp_NF_2,time_only,IML,1,0,1,0.0,,[],True
+LONO_3_wltp_NF_2,random_forest,PIC,4,0,4,0.0,,[],True
+LONO_3_wltp_NF_2,random_forest,PIM,4,0,4,0.0,,[],True
+LONO_3_wltp_NF_2,random_forest,WAF,4,0,4,0.0,,[],True
+LONO_3_wltp_NF_2,random_forest,IML,1,0,1,0.0,,[],True
+LONO_3_wltp_NF_2,maf_residual_all_sensors,PIC,4,2,2,0.5,761.1699896461796,"[684.836540395833, 837.5034388965261]",True
+LONO_3_wltp_NF_2,maf_residual_all_sensors,PIM,4,3,1,0.75,479.782913502488,"[479.78129454185, 479.782913502488, 637.2935199229889]",True
+LONO_3_wltp_NF_2,maf_residual_all_sensors,WAF,4,3,1,0.75,479.83503651420205,"[479.83503651420205, 39.698971412326, 1437.4737172156401]",True
+LONO_3_wltp_NF_2,maf_residual_all_sensors,IML,1,0,1,0.0,,[],True
+LONO_3_wltp_NF_2,pim_residual_all_sensors,PIC,4,1,3,0.25,1418.13608283598,[1418.13608283598],True
+LONO_3_wltp_NF_2,pim_residual_all_sensors,PIM,4,0,4,0.0,,[],True
+LONO_3_wltp_NF_2,pim_residual_all_sensors,WAF,4,1,3,0.25,1417.77690610861,[1417.77690610861],True
+LONO_3_wltp_NF_2,pim_residual_all_sensors,IML,1,0,1,0.0,,[],True
+LONO_3_wltp_NF_2,maf_pim_combined_residual,PIC,4,2,2,0.5,840.623945451214,"[843.69438733369, 837.553503568738]",True
+LONO_3_wltp_NF_2,maf_pim_combined_residual,PIM,4,0,4,0.0,,[],True
+LONO_3_wltp_NF_2,maf_pim_combined_residual,WAF,4,2,2,0.5,1412.5995391932902,"[1417.32708581478, 1407.8719925718]",True
+LONO_3_wltp_NF_2,maf_pim_combined_residual,IML,1,0,1,0.0,,[],True
+CYCLE_WLTP_to_FTP75,time_only,PIC,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,time_only,PIM,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,time_only,WAF,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,random_forest,PIC,6,1,5,0.16666666666666666,31.007794185676005,[31.007794185676005],True
+CYCLE_WLTP_to_FTP75,random_forest,PIM,6,2,4,0.3333333333333333,278.472844897373,"[369.77846137776805, 187.16722841697802]",True
+CYCLE_WLTP_to_FTP75,random_forest,WAF,6,5,1,0.8333333333333334,295.373359887905,"[295.373359887905, 89.96204103504499, 338.82680644321897, 548.689078081551, 177.56763042170104]",True
+CYCLE_WLTP_to_FTP75,maf_residual_all_sensors,PIC,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,maf_residual_all_sensors,PIM,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,maf_residual_all_sensors,WAF,6,3,3,0.5,477.233538555341,"[141.462941688835, 477.233538555341, 479.93425044259504]",True
+CYCLE_WLTP_to_FTP75,pim_residual_all_sensors,PIC,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,pim_residual_all_sensors,PIM,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,pim_residual_all_sensors,WAF,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,maf_pim_combined_residual,PIC,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,maf_pim_combined_residual,PIM,6,0,6,0.0,,[],True
+CYCLE_WLTP_to_FTP75,maf_pim_combined_residual,WAF,6,2,4,0.3333333333333333,478.60882334623,"[477.283396249865, 479.93425044259504]",True

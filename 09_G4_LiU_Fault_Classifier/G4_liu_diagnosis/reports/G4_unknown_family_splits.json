@@ -1,0 +1,307 @@
+[
+  {
+    "unknown_family": "pic",
+    "train": [
+      "ftp75city2_f_pim_085",
+      "ftp75city2_f_pim_090",
+      "ftp75city2_f_pim_095",
+      "ftp75city2_f_pim_105",
+      "ftp75city2_f_pim_110",
+      "ftp75city2_f_waf_085",
+      "ftp75city2_f_waf_090",
+      "ftp75city2_f_waf_095",
+      "ftp75city2_f_waf_105",
+      "ftp75city2_f_waf_110",
+      "wltp_f_iml_4mm",
+      "wltp_f_pim_085",
+      "wltp_f_pim_090",
+      "wltp_f_pim_095",
+      "wltp_f_pim_105",
+      "wltp_f_pim_110",
+      "wltp_f_waf_085",
+      "wltp_f_waf_090",
+      "wltp_f_waf_095",
+      "wltp_f_waf_105",
+      "wltp_f_waf_110"
+    ],
+    "calibration_known": [
+      "ftp75city2_f_pim_115",
+      "ftp75city2_f_waf_115",
+      "wltp_f_iml_6mm",
+      "wltp_f_pim_115",
+      "wltp_f_waf_115"
+    ],
+    "unknown_test": [
+      "ftp75city2_f_pic_085",
+      "ftp75city2_f_pic_090",
+      "ftp75city2_f_pic_095",
+      "ftp75city2_f_pic_105",
+      "ftp75city2_f_pic_110",
+      "ftp75city2_f_pic_115",
+      "wltp_f_pic_085",
+      "wltp_f_pic_090",
+      "wltp_f_pic_095",
+      "wltp_f_pic_105",
+      "wltp_f_pic_110",
+      "wltp_f_pic_115"
+    ],
+    "threshold_known_validation_only": 0.7260706523034679,
+    "known_validation": [
+      {
+        "recording": "ftp75city2_f_pim_115",
+        "true_family": "pim",
+        "max_mean_probability": 0.9437812208486963
+      },
+      {
+        "recording": "ftp75city2_f_waf_115",
+        "true_family": "waf",
+        "max_mean_probability": 0.9963446592651445
+      },
+      {
+        "recording": "wltp_f_iml_6mm",
+        "true_family": "iml",
+        "max_mean_probability": 0.8547980615402598
+      },
+      {
+        "recording": "wltp_f_pim_115",
+        "true_family": "pim",
+        "max_mean_probability": 0.64025237947894
+      },
+      {
+        "recording": "wltp_f_waf_115",
+        "true_family": "waf",
+        "max_mean_probability": 0.8773824511988733
+      }
+    ]
+  },
+  {
+    "unknown_family": "pim",
+    "train": [
+      "ftp75city2_f_pic_085",
+      "ftp75city2_f_pic_090",
+      "ftp75city2_f_pic_095",
+      "ftp75city2_f_pic_105",
+      "ftp75city2_f_pic_110",
+      "ftp75city2_f_waf_085",
+      "ftp75city2_f_waf_090",
+      "ftp75city2_f_waf_095",
+      "ftp75city2_f_waf_105",
+      "ftp75city2_f_waf_110",
+      "wltp_f_iml_4mm",
+      "wltp_f_pic_085",
+      "wltp_f_pic_090",
+      "wltp_f_pic_095",
+      "wltp_f_pic_105",
+      "wltp_f_pic_110",
+      "wltp_f_waf_085",
+      "wltp_f_waf_090",
+      "wltp_f_waf_095",
+      "wltp_f_waf_105",
+      "wltp_f_waf_110"
+    ],
+    "calibration_known": [
+      "ftp75city2_f_pic_115",
+      "ftp75city2_f_waf_115",
+      "wltp_f_iml_6mm",
+      "wltp_f_pic_115",
+      "wltp_f_waf_115"
+    ],
+    "unknown_test": [
+      "ftp75city2_f_pim_085",
+      "ftp75city2_f_pim_090",
+      "ftp75city2_f_pim_095",
+      "ftp75city2_f_pim_105",
+      "ftp75city2_f_pim_110",
+      "ftp75city2_f_pim_115",
+      "wltp_f_pim_085",
+      "wltp_f_pim_090",
+      "wltp_f_pim_095",
+      "wltp_f_pim_105",
+      "wltp_f_pim_110",
+      "wltp_f_pim_115"
+    ],
+    "threshold_known_validation_only": 0.6267839235538816,
+    "known_validation": [
+      {
+        "recording": "ftp75city2_f_pic_115",
+        "true_family": "pic",
+        "max_mean_probability": 0.7920484130109595
+      },
+      {
+        "recording": "ftp75city2_f_waf_115",
+        "true_family": "waf",
+        "max_mean_probability": 0.998042445969636
+      },
+      {
+        "recording": "wltp_f_iml_6mm",
+        "true_family": "iml",
+        "max_mean_probability": 0.859542629283705
+      },
+      {
+        "recording": "wltp_f_pic_115",
+        "true_family": "pic",
+        "max_mean_probability": 0.7230463150650693
+      },
+      {
+        "recording": "wltp_f_waf_115",
+        "true_family": "waf",
+        "max_mean_probability": 0.5626089958797564
+      }
+    ]
+  },
+  {
+    "unknown_family": "waf",
+    "train": [
+      "ftp75city2_f_pic_085",
+      "ftp75city2_f_pic_090",
+      "ftp75city2_f_pic_095",
+      "ftp75city2_f_pic_105",
+      "ftp75city2_f_pic_110",
+      "ftp75city2_f_pim_085",
+      "ftp75city2_f_pim_090",
+      "ftp75city2_f_pim_095",
+      "ftp75city2_f_pim_105",
+      "ftp75city2_f_pim_110",
+      "wltp_f_iml_4mm",
+      "wltp_f_pic_085",
+      "wltp_f_pic_090",
+      "wltp_f_pic_095",
+      "wltp_f_pic_105",
+      "wltp_f_pic_110",
+      "wltp_f_pim_085",
+      "wltp_f_pim_090",
+      "wltp_f_pim_095",
+      "wltp_f_pim_105",
+      "wltp_f_pim_110"
+    ],
+    "calibration_known": [
+      "ftp75city2_f_pic_115",
+      "ftp75city2_f_pim_115",
+      "wltp_f_iml_6mm",
+      "wltp_f_pic_115",
+      "wltp_f_pim_115"
+    ],
+    "unknown_test": [
+      "ftp75city2_f_waf_085",
+      "ftp75city2_f_waf_090",
+      "ftp75city2_f_waf_095",
+      "ftp75city2_f_waf_105",
+      "ftp75city2_f_waf_110",
+      "ftp75city2_f_waf_115",
+      "wltp_f_waf_085",
+      "wltp_f_waf_090",
+      "wltp_f_waf_095",
+      "wltp_f_waf_105",
+      "wltp_f_waf_110",
+      "wltp_f_waf_115"
+    ],
+    "threshold_known_validation_only": 0.5085666034079535,
+    "known_validation": [
+      {
+        "recording": "ftp75city2_f_pic_115",
+        "true_family": "pic",
+        "max_mean_probability": 0.5022962698832266
+      },
+      {
+        "recording": "ftp75city2_f_pim_115",
+        "true_family": "pim",
+        "max_mean_probability": 0.9367283838645111
+      },
+      {
+        "recording": "wltp_f_iml_6mm",
+        "true_family": "iml",
+        "max_mean_probability": 0.8315880585985812
+      },
+      {
+        "recording": "wltp_f_pic_115",
+        "true_family": "pic",
+        "max_mean_probability": 0.8551606732775069
+      },
+      {
+        "recording": "wltp_f_pim_115",
+        "true_family": "pim",
+        "max_mean_probability": 0.5179721036950437
+      }
+    ]
+  },
+  {
+    "unknown_family": "iml",
+    "train": [
+      "ftp75city2_f_pic_085",
+      "ftp75city2_f_pic_090",
+      "ftp75city2_f_pic_095",
+      "ftp75city2_f_pic_105",
+      "ftp75city2_f_pic_110",
+      "ftp75city2_f_pim_085",
+      "ftp75city2_f_pim_090",
+      "ftp75city2_f_pim_095",
+      "ftp75city2_f_pim_105",
+      "ftp75city2_f_pim_110",
+      "ftp75city2_f_waf_085",
+      "ftp75city2_f_waf_090",
+      "ftp75city2_f_waf_095",
+      "ftp75city2_f_waf_105",
+      "ftp75city2_f_waf_110",
+      "wltp_f_pic_085",
+      "wltp_f_pic_090",
+      "wltp_f_pic_095",
+      "wltp_f_pic_105",
+      "wltp_f_pic_110",
+      "wltp_f_pim_085",
+      "wltp_f_pim_090",
+      "wltp_f_pim_095",
+      "wltp_f_pim_105",
+      "wltp_f_pim_110",
+      "wltp_f_waf_085",
+      "wltp_f_waf_090",
+      "wltp_f_waf_095",
+      "wltp_f_waf_105",
+      "wltp_f_waf_110"
+    ],
+    "calibration_known": [
+      "ftp75city2_f_pic_115",
+      "ftp75city2_f_pim_115",
+      "ftp75city2_f_waf_115",
+      "wltp_f_pic_115",
+      "wltp_f_pim_115",
+      "wltp_f_waf_115"
+    ],
+    "unknown_test": [
+      "wltp_f_iml_4mm",
+      "wltp_f_iml_6mm"
+    ],
+    "threshold_known_validation_only": 0.48110957777722485,
+    "known_validation": [
+      {
+        "recording": "ftp75city2_f_pic_115",
+        "true_family": "pic",
+        "max_mean_probability": 0.49596293365710603
+      },
+      {
+        "recording": "ftp75city2_f_pim_115",
+        "true_family": "pim",
+        "max_mean_probability": 0.7989443540853065
+      },
+      {
+        "recording": "ftp75city2_f_waf_115",
+        "true_family": "waf",
+        "max_mean_probability": 0.9952158439574104
+      },
+      {
+        "recording": "wltp_f_pic_115",
+        "true_family": "pic",
+        "max_mean_probability": 0.6405636061898942
+      },
+      {
+        "recording": "wltp_f_pim_115",
+        "true_family": "pim",
+        "max_mean_probability": 0.4662562218973436
+      },
+      {
+        "recording": "wltp_f_waf_115",
+        "true_family": "waf",
+        "max_mean_probability": 0.4960372803433802
+      }
+    ]
+  }
+]

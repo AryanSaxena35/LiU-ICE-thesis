@@ -1,0 +1,8 @@
+LIU_DIAGNOSIS {"macro_f1": 0.4633299240775656, "baseline": 0.051285054330145095, "normal_recall": 0.796244607967521, "per_fault_recall": {"pic": 0.095004095004095, "pim": 0.39482758620689656, "waf": 0.3149769025042548, "iml": 0.8957219251336899}}
+LIU_SENSITIVITY 0 base rf_macro 0.221 time_macro 0.864
+LIU_SENSITIVITY 0 engineered rf_macro 0.392 time_macro 0.864
+LIU_SENSITIVITY 1 base rf_macro 0.649 time_macro 0.757
+LIU_SENSITIVITY 1 engineered rf_macro 0.594 time_macro 0.757
+LIU_SENSITIVITY 2 base rf_macro 0.501 time_macro 0.759
+LIU_SENSITIVITY 2 engineered rf_macro 0.47 time_macro 0.759
+LIU_EXTENDED_COMPLETE 19.35

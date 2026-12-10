@@ -1,0 +1,31 @@
+test_41_and_38 (test_integrity.IntegrityTests.test_41_and_38) ... ok
+test_intake_leak_onset (test_integrity.IntegrityTests.test_intake_leak_onset) ... ok
+test_persistence (test_integrity.IntegrityTests.test_persistence) ... ok
+test_split_disjoint (test_integrity.IntegrityTests.test_split_disjoint) ... ok
+test_trivial_baseline (test_integrity.IntegrityTests.test_trivial_baseline) ... ok
+test_leak_alias (test_onset_parser.MetadataParserTests.test_leak_alias) ... ok
+test_missing_or_malformed_onset_rejected (test_onset_parser.MetadataParserTests.test_missing_or_malformed_onset_rejected) ... ok
+test_api_health_models_and_reject_incompatible (test_research_extension.IntegrationTests.test_api_health_models_and_reject_incompatible) ... ok
+test_api_valid_toyota_payload (test_research_extension.IntegrationTests.test_api_valid_toyota_payload) ... ok
+test_fuel_status_not_guessed (test_research_extension.IntegrationTests.test_fuel_status_not_guessed) ... ok
+test_liu_diagnosis_always_experimental (test_research_extension.IntegrationTests.test_liu_diagnosis_always_experimental) ... ok
+test_model_registry_loads_all_three (test_research_extension.IntegrationTests.test_model_registry_loads_all_three) ... ok
+test_read_only_obd_replay_contract (test_research_extension.IntegrationTests.test_read_only_obd_replay_contract) ... ok
+test_toyota_missing_sensor_fails_closed (test_research_extension.IntegrationTests.test_toyota_missing_sensor_fails_closed) ... ok
+test_toyota_nonfinite_rejected (test_research_extension.IntegrationTests.test_toyota_nonfinite_rejected) ... ok
+test_toyota_raw_headers_inference (test_research_extension.IntegrationTests.test_toyota_raw_headers_inference) ... ok
+test_toyota_recording_stratification (test_research_extension.IntegrationTests.test_toyota_recording_stratification) ... ok
+test_ved_known_ice_candidate_allowed_with_disclaimer (test_research_extension.IntegrationTests.test_ved_known_ice_candidate_allowed_with_disclaimer) ... ok
+test_ved_rejects_mismatched_vehicle_id (test_research_extension.IntegrationTests.test_ved_rejects_mismatched_vehicle_id) ... ok
+test_ved_rejects_unknown_vehicle (test_research_extension.IntegrationTests.test_ved_rejects_unknown_vehicle) ... ok
+test_ved_streaming_handles_split_rows (test_research_extension.IntegrationTests.test_ved_streaming_handles_split_rows) ... ok
+test_classical_models_load (test_saved_artifacts.SavedArtifactTests.test_classical_models_load) ... ok
+test_dl_checkpoints_load (test_saved_artifacts.SavedArtifactTests.test_dl_checkpoints_load) ... ok
+test_causal_model_shapes (test_temporal.TemporalTests.test_causal_model_shapes) ... ok
+test_causality (test_temporal.TemporalTests.test_causality) ... ok
+test_no_windows_cross_sessions (test_temporal.TemporalTests.test_no_windows_cross_sessions) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.613s
+
+OK

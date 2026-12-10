@@ -1,0 +1,1865 @@
+[
+  {
+    "fold": "LOMO_085",
+    "model": "RF_10",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.7142857142857143,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 7,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.508,
+      19.507,
+      19.508,
+      1136.063,
+      1161.072,
+      19.507
+    ]
+  },
+  {
+    "fold": "LOMO_085",
+    "model": "RF_10_plus_residual",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.7142857142857143,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 7,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.508,
+      19.507,
+      19.508,
+      1322.073,
+      1577.596,
+      19.507
+    ]
+  },
+  {
+    "fold": "LOMO_085",
+    "model": "Tiny_CNN",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 4,
+    "median_stable_delay_seconds": 67.76050000000001,
+    "delay_seconds_all_detections": [
+      42.509,
+      93.012,
+      1452.088,
+      19.507
+    ]
+  },
+  {
+    "fold": "LOMO_085",
+    "model": "Majority_class",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 2,
+    "median_stable_delay_seconds": 19.507,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.507
+    ]
+  },
+  {
+    "fold": "LOMO_085",
+    "model": "Random_uniform_per_recording",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 2,
+    "median_stable_delay_seconds": 19.5075,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.508
+    ]
+  },
+  {
+    "fold": "LOMO_090",
+    "model": "RF_10",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.8571428571428571,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 6,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.508,
+      19.507,
+      19.508,
+      19.506,
+      19.508,
+      20.001
+    ]
+  },
+  {
+    "fold": "LOMO_090",
+    "model": "RF_10_plus_residual",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.8571428571428571,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 6,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.508,
+      19.507,
+      19.508,
+      19.506,
+      19.508,
+      20.001
+    ]
+  },
+  {
+    "fold": "LOMO_090",
+    "model": "Tiny_CNN",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.5714285714285714,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 5,
+    "median_stable_delay_seconds": 29.009,
+    "delay_seconds_all_detections": [
+      34.508,
+      19.507,
+      19.508,
+      29.009,
+      52.001
+    ]
+  },
+  {
+    "fold": "LOMO_090",
+    "model": "Majority_class",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 2,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.508,
+      19.508
+    ]
+  },
+  {
+    "fold": "LOMO_090",
+    "model": "Random_uniform_per_recording",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.0,
+    "confusion_rows_true_cols_pred": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 0,
+    "median_stable_delay_seconds": null,
+    "delay_seconds_all_detections": []
+  },
+  {
+    "fold": "LOMO_095",
+    "model": "RF_10",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.8571428571428571,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 6,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.508,
+      19.508,
+      19.508,
+      34.009,
+      79.51
+    ]
+  },
+  {
+    "fold": "LOMO_095",
+    "model": "RF_10_plus_residual",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.8571428571428571,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 6,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      40.008,
+      19.508,
+      19.508,
+      19.508,
+      19.508,
+      101.011
+    ]
+  },
+  {
+    "fold": "LOMO_095",
+    "model": "Tiny_CNN",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.5714285714285714,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 7,
+    "median_stable_delay_seconds": 31.009,
+    "delay_seconds_all_detections": [
+      29.508,
+      19.508,
+      31.009,
+      191.517,
+      27.008,
+      195.015,
+      1138.117
+    ]
+  },
+  {
+    "fold": "LOMO_095",
+    "model": "Majority_class",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 2,
+    "median_stable_delay_seconds": 19.5075,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.508
+    ]
+  },
+  {
+    "fold": "LOMO_095",
+    "model": "Random_uniform_per_recording",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.0,
+    "confusion_rows_true_cols_pred": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 0,
+    "median_stable_delay_seconds": null,
+    "delay_seconds_all_detections": []
+  },
+  {
+    "fold": "LOMO_105",
+    "model": "RF_10",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.5714285714285714,
+    "confusion_rows_true_cols_pred": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 6,
+    "median_stable_delay_seconds": 25.029,
+    "delay_seconds_all_detections": [
+      487.029,
+      396.024,
+      19.508,
+      19.506,
+      30.509,
+      19.549
+    ]
+  },
+  {
+    "fold": "LOMO_105",
+    "model": "RF_10_plus_residual",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.5714285714285714,
+    "confusion_rows_true_cols_pred": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 5,
+    "median_stable_delay_seconds": 19.549,
+    "delay_seconds_all_detections": [
+      394.024,
+      19.508,
+      19.506,
+      32.509,
+      19.549
+    ]
+  },
+  {
+    "fold": "LOMO_105",
+    "model": "Tiny_CNN",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.7142857142857143,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 6,
+    "median_stable_delay_seconds": 23.5285,
+    "delay_seconds_all_detections": [
+      19.506,
+      382.524,
+      19.508,
+      19.508,
+      35.509,
+      27.549
+    ]
+  },
+  {
+    "fold": "LOMO_105",
+    "model": "Majority_class",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 2,
+    "median_stable_delay_seconds": 19.506999999999998,
+    "delay_seconds_all_detections": [
+      19.506,
+      19.508
+    ]
+  },
+  {
+    "fold": "LOMO_105",
+    "model": "Random_uniform_per_recording",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.14285714285714285,
+    "confusion_rows_true_cols_pred": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 1,
+    "median_stable_delay_seconds": 19.507,
+    "delay_seconds_all_detections": [
+      19.507
+    ]
+  },
+  {
+    "fold": "LOMO_110",
+    "model": "RF_10",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.7142857142857143,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 7,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.507,
+      19.508,
+      19.508,
+      19.506,
+      110.501,
+      1680.642
+    ]
+  },
+  {
+    "fold": "LOMO_110",
+    "model": "RF_10_plus_residual",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.5714285714285714,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 6,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.507,
+      19.508,
+      19.508,
+      71.508,
+      261.001
+    ]
+  },
+  {
+    "fold": "LOMO_110",
+    "model": "Tiny_CNN",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.42857142857142855,
+    "confusion_rows_true_cols_pred": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 5,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.507,
+      211.517,
+      19.508,
+      828.044,
+      19.5
+    ]
+  },
+  {
+    "fold": "LOMO_110",
+    "model": "Majority_class",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 2,
+    "median_stable_delay_seconds": 19.506500000000003,
+    "delay_seconds_all_detections": [
+      19.507,
+      19.506
+    ]
+  },
+  {
+    "fold": "LOMO_110",
+    "model": "Random_uniform_per_recording",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.14285714285714285,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 1,
+    "median_stable_delay_seconds": 19.507,
+    "delay_seconds_all_detections": [
+      19.507
+    ]
+  },
+  {
+    "fold": "LOMO_115",
+    "model": "RF_10",
+    "test_n_recordings": 7,
+    "accuracy_recording": 1.0,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 7,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.508,
+      19.508,
+      19.508,
+      19.506,
+      117.013,
+      854.056,
+      19.547
+    ]
+  },
+  {
+    "fold": "LOMO_115",
+    "model": "RF_10_plus_residual",
+    "test_n_recordings": 7,
+    "accuracy_recording": 1.0,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 1,
+        "recall": 1.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 7,
+    "median_stable_delay_seconds": 27.008,
+    "delay_seconds_all_detections": [
+      19.508,
+      19.508,
+      19.508,
+      28.006,
+      27.008,
+      97.013,
+      85.051
+    ]
+  },
+  {
+    "fold": "LOMO_115",
+    "model": "Tiny_CNN",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.7142857142857143,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 5,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.508,
+      19.508,
+      19.508,
+      19.508,
+      19.508
+    ]
+  },
+  {
+    "fold": "LOMO_115",
+    "model": "Majority_class",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.2857142857142857,
+    "confusion_rows_true_cols_pred": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 2,
+        "recall": 1.0
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 2,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.508,
+      19.508
+    ]
+  },
+  {
+    "fold": "LOMO_115",
+    "model": "Random_uniform_per_recording",
+    "test_n_recordings": 7,
+    "accuracy_recording": 0.14285714285714285,
+    "confusion_rows_true_cols_pred": [
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "families": {
+      "pic": {
+        "n_recordings": 2,
+        "correct": 1,
+        "recall": 0.5
+      },
+      "pim": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "waf": {
+        "n_recordings": 2,
+        "correct": 0,
+        "recall": 0.0
+      },
+      "iml": {
+        "n_recordings": 1,
+        "correct": 0,
+        "recall": 0.0
+      }
+    },
+    "n_with_10s_stable_correct_prediction": 1,
+    "median_stable_delay_seconds": 19.508,
+    "delay_seconds_all_detections": [
+      19.508
+    ]
+  }
+]

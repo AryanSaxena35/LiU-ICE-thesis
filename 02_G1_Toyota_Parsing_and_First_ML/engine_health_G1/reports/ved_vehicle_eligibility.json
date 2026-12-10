@@ -1,0 +1,1791 @@
+{
+  "metadata_source": "VED_Static_Data_ICE&HEV.xlsx",
+  "entries": {
+    "2": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L T/C"
+    },
+    "5": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "7": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "8": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "12": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "108": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-4V/FI 6.0L"
+    },
+    "110": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "115": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.5L"
+    },
+    "116": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "10-FI 6.8L"
+    },
+    "119": {
+      "category": "explicit_diesel",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-DSL 6.7L T/C"
+    },
+    "120": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-4V/FI 6.0L"
+    },
+    "123": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "124": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "125": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.4L"
+    },
+    "126": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 4.7L"
+    },
+    "128": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.4L"
+    },
+    "129": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "130": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "131": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 5.3L "
+    },
+    "132": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "133": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "135": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "137": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "138": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L PZEV"
+    },
+    "139": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "140": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "141": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "142": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "143": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 4.8L"
+    },
+    "145": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "147": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "148": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.2L"
+    },
+    "149": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "150": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-FI 1.3L GAS/ELEC."
+    },
+    "153": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "5-FI 2.5L"
+    },
+    "154": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "155": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "5-FI 2.5L"
+    },
+    "156": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "157": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "159": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "160": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "161": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "162": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "163": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "164": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "165": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "167": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "169": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.7L"
+    },
+    "172": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 4.8L"
+    },
+    "174": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.2L"
+    },
+    "176": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "179": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "180": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.6L"
+    },
+    "181": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "184": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.3L T/C"
+    },
+    "185": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "187": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "189": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 5.4L"
+    },
+    "190": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "191": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "192": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "193": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "195": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "196": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 4.3L"
+    },
+    "199": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "200": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "5-FI 2.5L PZEV"
+    },
+    "201": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "202": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "203": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.3L"
+    },
+    "205": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.2L"
+    },
+    "206": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L T/C"
+    },
+    "207": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.8L"
+    },
+    "208": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "209": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "211": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "212": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.3L"
+    },
+    "213": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-EFI 4.2L "
+    },
+    "214": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-EFI 3.0L"
+    },
+    "215": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 4.6L"
+    },
+    "216": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "217": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-EFI 5.0L"
+    },
+    "218": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "220": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "222": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-EFI 3.0L"
+    },
+    "223": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI T/C 1.4L"
+    },
+    "225": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L T/C"
+    },
+    "228": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.0L"
+    },
+    "230": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "231": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "232": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "233": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.7L"
+    },
+    "234": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 2.7L"
+    },
+    "235": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.1L"
+    },
+    "237": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.0L"
+    },
+    "238": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.6L T/C"
+    },
+    "240": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "241": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "242": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "243": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.7L"
+    },
+    "244": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "246": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 2.7L"
+    },
+    "247": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "248": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "249": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 4.8L"
+    },
+    "250": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 5.3L"
+    },
+    "251": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "252": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 4.2L"
+    },
+    "254": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "255": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "257": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "258": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "259": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 2.7L"
+    },
+    "260": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "262": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.3L"
+    },
+    "264": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "265": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.0L"
+    },
+    "266": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "267": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "268": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "269": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "270": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "271": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "272": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "273": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "274": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.4L T/C"
+    },
+    "275": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "276": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "278": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "280": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.8L"
+    },
+    "282": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "283": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "285": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "286": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-EFI 3.0L"
+    },
+    "288": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.7L"
+    },
+    "289": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "291": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "292": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "293": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.4L T/C"
+    },
+    "297": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "298": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "299": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "300": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "301": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.3L ULEV"
+    },
+    "302": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "303": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "304": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "306": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "307": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "308": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "309": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "311": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L T/C"
+    },
+    "312": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "313": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "315": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "318": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "319": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "321": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.8L"
+    },
+    "323": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.6L T/C"
+    },
+    "324": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "325": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "326": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L T/C"
+    },
+    "328": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "329": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "330": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "332": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L PZEV"
+    },
+    "333": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "334": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI T/C 1.4L"
+    },
+    "337": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "338": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "340": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "344": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.3L"
+    },
+    "345": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "346": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "347": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "6-GAS/ELECTRIC 3.3L"
+    },
+    "348": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "349": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.5L"
+    },
+    "350": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "351": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "353": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "354": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.8L"
+    },
+    "355": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "356": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "357": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.5L"
+    },
+    "359": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "360": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "366": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "367": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "368": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.4L"
+    },
+    "369": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "370": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "372": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "374": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "375": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "6-GAS/ELECTRIC 3.3L"
+    },
+    "376": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "6-GAS/ELECTRIC 3.3L"
+    },
+    "378": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "380": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "381": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.4L"
+    },
+    "382": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "383": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "384": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "385": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "386": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "387": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "389": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "392": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "6-GAS/ELECTRIC 3.5L"
+    },
+    "393": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.5L"
+    },
+    "394": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 5.3L"
+    },
+    "397": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "399": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "400": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "401": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "402": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "403": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "404": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "405": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "406": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "3-FI 1.0L GAS/ELEC."
+    },
+    "407": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.3L"
+    },
+    "409": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "410": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.5L"
+    },
+    "411": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "413": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "414": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "415": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L PZEV"
+    },
+    "416": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "418": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "422": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "426": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.4L T/C"
+    },
+    "428": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "429": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "430": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "432": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.4L T/C"
+    },
+    "433": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "434": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.4L T/C"
+    },
+    "435": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "436": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "437": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "438": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "6-GAS/ELECTRIC 3.5L"
+    },
+    "439": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "440": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "441": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "444": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "445": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.4L"
+    },
+    "447": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "448": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "450": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "451": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "452": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "454": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 5.7L HEMI (Hemi engine)"
+    },
+    "456": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "458": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.4L"
+    },
+    "459": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "460": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.3L"
+    },
+    "461": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "462": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "463": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-EFI 3.0L"
+    },
+    "464": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "465": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "466": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "467": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "468": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "469": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "470": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "472": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.7L"
+    },
+    "473": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "474": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "475": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "476": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "477": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "478": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI T/C 2.0L"
+    },
+    "480": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "482": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "483": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "484": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "485": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "486": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "8-FI 5.7L HEMI"
+    },
+    "487": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "488": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "489": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-242-MFI 4.0L"
+    },
+    "490": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "494": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "498": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 2.7L"
+    },
+    "500": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "501": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "502": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "503": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "504": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.3L"
+    },
+    "505": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.8L"
+    },
+    "506": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "507": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "516": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.3L T/C"
+    },
+    "517": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "519": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.8L"
+    },
+    "521": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "522": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "526": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "527": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-EFI 3.0L"
+    },
+    "528": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.3L"
+    },
+    "529": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.7L"
+    },
+    "530": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "531": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "532": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.5L"
+    },
+    "533": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L T/C"
+    },
+    "534": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "535": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.6L"
+    },
+    "538": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "5-FI 2.5L"
+    },
+    "539": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "540": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI S/C 1.8L GAS"
+    },
+    "543": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "546": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L"
+    },
+    "547": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.6L"
+    },
+    "548": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.5L T/C"
+    },
+    "549": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "552": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "555": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "557": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "558": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.6L"
+    },
+    "562": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "563": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "564": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "565": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-FI 1.3L GAS/ELEC."
+    },
+    "566": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "571": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "573": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.8L"
+    },
+    "574": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "575": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "576": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "577": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.4L"
+    },
+    "578": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.8L"
+    },
+    "579": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.0L"
+    },
+    "580": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "581": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "584": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "587": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "2.3L Gasoline I4"
+    },
+    "588": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "I4 2.4L Flex Fuel"
+    },
+    "591": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "592": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "2.4L"
+    },
+    "595": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.6L T/C"
+    },
+    "596": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "3.0L 6cyl 4A"
+    },
+    "597": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "H-4 2.0 L/122"
+    },
+    "598": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "599": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "I4 2.2L"
+    },
+    "600": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 1.6L"
+    },
+    "601": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.5L"
+    },
+    "602": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "V6 4.0L"
+    },
+    "603": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "V6 3.1L"
+    },
+    "604": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "V8 4.7L"
+    },
+    "605": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 2.3L"
+    },
+    "606": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "6-FI 3.5L"
+    },
+    "607": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "V6 3.0L"
+    },
+    "608": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "4-FI 2.0L"
+    },
+    "609": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "V6 3.8L"
+    },
+    "610": {
+      "category": "hybrid",
+      "vehicle_type": "HEV",
+      "engine_configuration": "4-GAS/ELECTRIC 1.5L"
+    },
+    "616": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "V6 3.5L"
+    },
+    "618": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "V6 3.5L"
+    },
+    "624": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "H-4 2.5L"
+    },
+    "625": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "I-4 1.8L"
+    },
+    "630": {
+      "category": "ice_fuel_unverified",
+      "vehicle_type": "ICE",
+      "engine_configuration": "I-4 2.4L"
+    }
+  },
+  "source_sha256": "addb23d937ef7d943620755f478cc5a24316a7d61dee232ffbfd9b6e50986dae"
+}

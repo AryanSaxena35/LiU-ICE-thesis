@@ -1,0 +1,8 @@
+{
+  "expected_random_per_class_accuracy": 0.25,
+  "seeded_single_run_accuracy": 0.11904761904761904,
+  "monte_carlo_draws": 10000,
+  "monte_carlo_mean_accuracy": 0.2497833333333333,
+  "monte_carlo_q025_accuracy": 0.11904761904761904,
+  "monte_carlo_q975_accuracy": 0.38095238095238093
+}

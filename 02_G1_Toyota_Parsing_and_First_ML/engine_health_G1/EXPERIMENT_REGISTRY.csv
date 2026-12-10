@@ -1,0 +1,10 @@
+experiment_id,dataset,task,model,data_status,execution_status,artifact,metrics,limitations
+liu_classical_v1,LiU-ICE,binary laboratory fault detection,IsolationForest+RandomForest+controls,real_41_csv,EXECUTED,artifacts/models/liu_rf.joblib,reports/liu_classical_metrics.json,time-only shortcut stronger
+liu_dl_v1,LiU-ICE,binary temporal lab fault detection,CausalCNN+GRU,real_41_csv,EXECUTED,artifacts/models/liu_cnn.pth,reports/liu_dl_metrics.json,weak across-cycle nominal generalization
+liu_extended_v2,LiU-ICE,nominal holdout sensitivity,RF baseline+engineered ablation,real_41_csv,EXECUTED,artifacts/logs/liu_extended.log,reports/liu_robustness_metrics.json,repeated driving cycle correlation
+liu_diagnosis_v1,LiU-ICE,exploratory five-class laboratory fault-family diagnosis,RandomForest,real_41_csv,EXECUTED,artifacts/models/liu_fault_family_rf.joblib,reports/liu_diagnosis_metrics.json,only one leak recording in each train/test
+Toyota_monitor_v1,Toyota carOBD,unlabeled anomaly monitoring,IsolationForest,real_129_csv,INVALIDATED_PARSER_MISALIGNMENT,artifacts/models/INVALIDATED_toyota_monitor.joblib,reports/INVALIDATED_toyota_metrics.json,Source 27/28 field mismatch shifted columns in historical parser; do not serve or cite metrics
+Toyota_monitor_G1,Toyota carOBD,unlabeled anomaly monitoring,IsolationForest,real_129_csv_corrected_parser,EXECUTED,artifacts/models/toyota_monitor_G1_corrected.joblib,reports/toyota_metrics.json,Same v1 77/26/26 sessions; four raw field-count exceptions documented; no fault ground truth
+VED_monitor_v1,VED,unlabeled multi-vehicle monitoring,IsolationForest,real_22_csv,EXECUTED,artifacts/models/ved_ice_candidate_monitor.joblib,reports/ved_metrics.json,ICE fuel subtype not confirmed petrol
+unified_inference_v1,All three,separate source-specific model inference,FastAPI+CSV replay,real_source_replays,EXECUTED,src/inference.py,artifacts/logs/full_test_suite.log,not a vehicle safety product
+physical_car_road_test,petrol passenger car,read-only OBD hardware validation,not chosen,not provided,NOT_EXECUTED,src/obd_interface.py,PROJECT_STATUS.md,requires authorized actual car and adapter

@@ -1,0 +1,114 @@
+{
+  "release": "G2b_LiU_preonset_evaluation",
+  "source_dataset": "original LiU-ICE trainingdata.zip (excluded)",
+  "files": {
+    "G2b_STATUS.md": {
+      "size_bytes": 1365,
+      "sha256": "d0e9964013251f006bcc9843a883ae0ce6438ae6d3b5afe029074a64e37b0cc4"
+    },
+    "README.md": {
+      "size_bytes": 3561,
+      "sha256": "d433bf97e1a62eaa0501c1b85a9c4c58fdbfac9087045ac40ee62c5180e2c076"
+    },
+    "artifacts/logs/G2b_independent_execution_verification.log": {
+      "size_bytes": 464,
+      "sha256": "2dc93aba9114c6cc7f1972da82013d32aed9b0b50474a5bbd91254e5034d6977"
+    },
+    "artifacts/logs/G2b_training_and_evaluation.log": {
+      "size_bytes": 2969,
+      "sha256": "968ecd23083bd24486254f48da11b6dcfe48def8d47220049509722da970d920"
+    },
+    "artifacts/logs/G2b_unit_tests.log": {
+      "size_bytes": 1565,
+      "sha256": "56a0132c0b4dfcf4e87edc99bfe5c9ab4ed6bc5018a8aa2c3ce4c9537813e35e"
+    },
+    "artifacts/models/CYCLE_WLTP_to_FTP75_G2b_models.joblib": {
+      "size_bytes": 1091034,
+      "sha256": "92b379fc7bf48268f801b4c48e24989fb2351728ca97b8c370503906448a965f"
+    },
+    "artifacts/models/LONO_1_ftp75city2_NF_G2b_models.joblib": {
+      "size_bytes": 1130222,
+      "sha256": "4e8d30a77c92e53c9b5ccc68220f97ef325608d19f95ca54eb7ec3e41d5bbe5d"
+    },
+    "artifacts/models/LONO_2_wltp_NF_G2b_models.joblib": {
+      "size_bytes": 1111976,
+      "sha256": "c3369a070f1dcd1b506c7ba8c4aa124d0ee2befa86231e9f479d2ccae2b1540e"
+    },
+    "artifacts/models/LONO_3_wltp_NF_2_G2b_models.joblib": {
+      "size_bytes": 1111976,
+      "sha256": "c3369a070f1dcd1b506c7ba8c4aa124d0ee2befa86231e9f479d2ccae2b1540e"
+    },
+    "reports/G2b_MAF_residual_distribution.png": {
+      "size_bytes": 51211,
+      "sha256": "e31d5c5c4b7c1b118817e0c7d8930429dddc740b42bde26411ba3ae85492d83b"
+    },
+    "reports/G2b_PROTOCOL_AND_RESULTS.md": {
+      "size_bytes": 24155,
+      "sha256": "7b3182d602101d5d7a77a0dcc162b299ba39007b777c7ec1edd480d4f308d3c6"
+    },
+    "reports/G2b_delay_distributions_by_family_magnitude_cycle.csv": {
+      "size_bytes": 17376,
+      "sha256": "9486fd6d8a5e4a4e77b8df909aa9a09eca9daad2c2c93335c016c6306c3ab87f"
+    },
+    "reports/G2b_exact_recording_splits.json": {
+      "size_bytes": 6879,
+      "sha256": "9f65ffd14c2cb0be8aa8f396b0833f505164d9838a5f4674c960baa5db2ec963"
+    },
+    "reports/G2b_executed_metrics.json": {
+      "size_bytes": 414306,
+      "sha256": "f0edd14599987f8194984d243d415b3ff83d7aa989b62a86fca93381bed13157"
+    },
+    "reports/G2b_execution_validation.json": {
+      "size_bytes": 463,
+      "sha256": "6aab9a518d67f2e05eee469c786d3010e9f9dbb022f44b25cc28518d4c32c666"
+    },
+    "reports/G2b_model_comparison.csv": {
+      "size_bytes": 932,
+      "sha256": "91d8c10c3468d4021430fcd9d6d94c0dc062e26db6907393fe63ab1f23a690c9"
+    },
+    "reports/G2b_per_recording.csv": {
+      "size_bytes": 37408,
+      "sha256": "f866b2d5f70988b74e555401cd0c4c4f626b53157b8c6524797c5a5769f2ff9f"
+    },
+    "reports/G2b_residual_distribution_summary.csv": {
+      "size_bytes": 3929,
+      "sha256": "f0f071ce939dd5d100be21da5d1444ec88602761703c8999e8cb03ff5c99cc59"
+    },
+    "requirements.txt": {
+      "size_bytes": 82,
+      "sha256": "d0dba085f0c3d42055982ed6be231d9bcbf14a234f9f3670cdade10aeb4f93f3"
+    },
+    "scripts/build_report.py": {
+      "size_bytes": 12660,
+      "sha256": "0628eac59c81959099e1e3a58b5604c772a128225a28a621c00b44fdd0624f7c"
+    },
+    "scripts/run_g2b.py": {
+      "size_bytes": 12280,
+      "sha256": "6131427389c0a5e447820cdc7d786c39c6af99ce998f34329f466ab3ffbbaaeb"
+    },
+    "scripts/verify_execution.py": {
+      "size_bytes": 4242,
+      "sha256": "353491f995459a951cc0e4ab2c76f0b0253539ea0e8f826a25f8ee87b480c48e"
+    },
+    "src/__init__.py": {
+      "size_bytes": 35,
+      "sha256": "7009096695affcaf9cbdc832007d5d19e45233e03db96da2c9fd61aec458ce8c"
+    },
+    "src/g2b_models.py": {
+      "size_bytes": 4260,
+      "sha256": "a7812092d382825a54dabc44736e18cafcc2cc96bdf8370829f8c2cfbfc1cb5d"
+    },
+    "src/g2b_protocol.py": {
+      "size_bytes": 9922,
+      "sha256": "028907d98a1aa5c84f0780d83db671df663f316557568e08e5fd989b0e8f9e0d"
+    },
+    "src/liu.py": {
+      "size_bytes": 6185,
+      "sha256": "aa4cab8fbfe6d8ef58ea95fba747683a8c488aa28fb52d25ef964a0e4fec73a1"
+    },
+    "tests/test_g2b.py": {
+      "size_bytes": 5635,
+      "sha256": "77eae0bb66d659e404e8fa90c6dce11ecebcf0f91fbbd6f5697bcdd6b9c227a9"
+    }
+  }
+}

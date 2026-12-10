@@ -1,0 +1,9 @@
+{
+  "files_with_schema_failures": [
+    "idle1.csv",
+    "live16.csv",
+    "live6.csv",
+    "ufpe4.csv"
+  ],
+  "files_with_range_failures": []
+}

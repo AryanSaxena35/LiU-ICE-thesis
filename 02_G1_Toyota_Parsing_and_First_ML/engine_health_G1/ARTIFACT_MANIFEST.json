@@ -1,0 +1,586 @@
+{
+  "release": "G1 Toyota parser repair; other domains unchanged",
+  "original_data_included": false,
+  "source": "carOBD-master.zip (provided separately)",
+  "file_count_excluding_manifest": 104,
+  "changes_or_added_files_vs_integrated_base": [
+    {
+      "path": "EXPERIMENT_REGISTRY.csv",
+      "status": "modified"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "status": "modified"
+    },
+    {
+      "path": "README.md",
+      "status": "modified"
+    },
+    {
+      "path": "artifacts/logs/G1_all_tests.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/G1_clean_extract_verify.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/G1_toyota_raw_audit.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/G1_toyota_regression_tests.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/G1_toyota_replay.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/G1_toyota_strict_source_contract.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/G1_verify_milestone.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/INVALIDATED_toyota_train.log",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/logs/toyota_train.log",
+      "status": "modified"
+    },
+    {
+      "path": "artifacts/models/INVALIDATED_toyota_monitor.joblib",
+      "status": "added"
+    },
+    {
+      "path": "artifacts/models/toyota_monitor_G1_corrected.joblib",
+      "status": "added"
+    },
+    {
+      "path": "reports/EXTENDED_EXPERIMENT_REPORT.md",
+      "status": "modified"
+    },
+    {
+      "path": "reports/G1_Toyota_Report.md",
+      "status": "added"
+    },
+    {
+      "path": "reports/G1_drive9_raw_before_after_full_27_columns.json",
+      "status": "added"
+    },
+    {
+      "path": "reports/G1_quarantined_legacy_artifact_evidence.json",
+      "status": "added"
+    },
+    {
+      "path": "reports/G1_toyota_129_field_and_range_inventory.csv",
+      "status": "added"
+    },
+    {
+      "path": "reports/G1_toyota_drive9_first3_before_after.csv",
+      "status": "added"
+    },
+    {
+      "path": "reports/G1_toyota_failed_recordings.json",
+      "status": "added"
+    },
+    {
+      "path": "reports/G1_toyota_raw_contract_audit.json",
+      "status": "added"
+    },
+    {
+      "path": "reports/INVALIDATED_replay_toyota_drive1.csv",
+      "status": "added"
+    },
+    {
+      "path": "reports/INVALIDATED_replay_toyota_drive1.json",
+      "status": "added"
+    },
+    {
+      "path": "reports/INVALIDATED_toyota_anomaly_by_regime.png",
+      "status": "added"
+    },
+    {
+      "path": "reports/INVALIDATED_toyota_metrics.json",
+      "status": "added"
+    },
+    {
+      "path": "reports/INVALIDATED_toyota_regime_results.csv",
+      "status": "added"
+    },
+    {
+      "path": "reports/INVALIDATED_toyota_session_results.csv",
+      "status": "added"
+    },
+    {
+      "path": "reports/replay_toyota_drive1.csv",
+      "status": "modified"
+    },
+    {
+      "path": "reports/replay_toyota_drive1.json",
+      "status": "modified"
+    },
+    {
+      "path": "reports/toyota_metrics.json",
+      "status": "modified"
+    },
+    {
+      "path": "reports/toyota_regime_results.csv",
+      "status": "modified"
+    },
+    {
+      "path": "reports/toyota_session_results.csv",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/audit_toyota_g1.py",
+      "status": "added"
+    },
+    {
+      "path": "scripts/replay_unified.py",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/train_toyota.py",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/verify_milestone.py",
+      "status": "modified"
+    },
+    {
+      "path": "src/adapters/toyota.py",
+      "status": "modified"
+    },
+    {
+      "path": "src/inference.py",
+      "status": "modified"
+    },
+    {
+      "path": "tests/test_toyota_g1.py",
+      "status": "added"
+    }
+  ],
+  "artifacts": {
+    "DATASET_CONTRACTS.md": {
+      "sha256": "f9663839fb87c4ebd4d07d128973db4ad6e37168bfec637e28bcac56671f7607",
+      "size": 3137
+    },
+    "EXPERIMENT_REGISTRY.csv": {
+      "sha256": "02a021eb3b03c96fb5ddbae8edfe5f4836036e5a941909a6812dd6745d73bfc1",
+      "size": 2145
+    },
+    "PROJECT_STATUS.md": {
+      "sha256": "d64ce4c854d4a38428a6bd3784a46d2aad5d59a84297042a462fcad2cd43120f",
+      "size": 4551
+    },
+    "README.md": {
+      "sha256": "e3619e641e764ff09c34f5adc759c6a48293bb93d47adf7734c9684a410946bd",
+      "size": 7412
+    },
+    "artifacts/logs/G1_all_tests.log": {
+      "sha256": "96fa54a65fbfe4668e23cd3590de3b5e22fdef35ccb944ca1e55505811fd3a01",
+      "size": 4099
+    },
+    "artifacts/logs/G1_clean_extract_verify.log": {
+      "sha256": "d83fe2a5f354c4caaa9d8917d6cedd73dc7d948ec567eab94af0dccce7ab95b0",
+      "size": 4392
+    },
+    "artifacts/logs/G1_toyota_raw_audit.log": {
+      "sha256": "24750fdbd18ce439c93e29c90623c1669dd266a1b3b7b1c13c13e2f82d69f583",
+      "size": 1101
+    },
+    "artifacts/logs/G1_toyota_regression_tests.log": {
+      "sha256": "b34a1e250817afc013cf15a32cb1d982600191e5a447352184aab9410d0eb5eb",
+      "size": 1304
+    },
+    "artifacts/logs/G1_toyota_replay.log": {
+      "sha256": "9378c97b5629524b6863995b3b309b5fe09893b6b2424dbf7bef137e380347d3",
+      "size": 929
+    },
+    "artifacts/logs/G1_toyota_strict_source_contract.log": {
+      "sha256": "c1ad969ba3935a509ff72c4bfbec46db943bb1c66f04a4fe05ee6c98565250d9",
+      "size": 1314
+    },
+    "artifacts/logs/G1_verify_milestone.log": {
+      "sha256": "8d3d99f3979798c226ec7c025b6207bbe1319fbf6bfdd9a65cb3060ca068badc",
+      "size": 125
+    },
+    "artifacts/logs/INVALIDATED_toyota_train.log": {
+      "sha256": "1f5749898c04e15bb25cae7b166e82e37b989a045404e4b1398c6cc4ec31b9b3",
+      "size": 1176
+    },
+    "artifacts/logs/fresh_package_verification.log": {
+      "sha256": "2917fb7ce01989306278b159521967e45b7eb1b3127d2dd222fea04e4e407634",
+      "size": 7098
+    },
+    "artifacts/logs/full_test_suite.log": {
+      "sha256": "af8961c95e6b595e36ab663b1dabd5da021bd1b2fcb19179da7cc10503d1ad57",
+      "size": 2893
+    },
+    "artifacts/logs/liu_extended.log": {
+      "sha256": "28a01fd491c17b05a42ec25b8036eae33b75eb3ef698a0dca3ef89479e4f01f1",
+      "size": 622
+    },
+    "artifacts/logs/liu_train_classical.log": {
+      "sha256": "dbc5637d3c9b1b76d0a5edb6bb96e3cd3d34026df7dd2b636505036a94e8bfbc",
+      "size": 907
+    },
+    "artifacts/logs/liu_train_dl.log": {
+      "sha256": "7168a848b6565a2ac05be35a657068a587844f032ca4e3bf234f8bbfd1676bf4",
+      "size": 509
+    },
+    "artifacts/logs/test_results.log": {
+      "sha256": "421b170d578517520fa6d3e65a278e7adb1cc6f024cc5dd310497fb856bb2571",
+      "size": 1151
+    },
+    "artifacts/logs/toyota_train.log": {
+      "sha256": "6ee20c0f4a045c4aa6e04f06e04a54d29b8dfc5f42e0f39643ee9c651920955a",
+      "size": 1375
+    },
+    "artifacts/logs/ved_portable_reproduction.log": {
+      "sha256": "6f59b1bc30264fae6bcf503ff3bd78f3a62642dfa657810bdc94640d983b85b8",
+      "size": 980
+    },
+    "artifacts/logs/ved_train.log": {
+      "sha256": "6f59b1bc30264fae6bcf503ff3bd78f3a62642dfa657810bdc94640d983b85b8",
+      "size": 980
+    },
+    "artifacts/logs/verify_milestone.log": {
+      "sha256": "8d3d99f3979798c226ec7c025b6207bbe1319fbf6bfdd9a65cb3060ca068badc",
+      "size": 125
+    },
+    "artifacts/models/INVALIDATED_toyota_monitor.joblib": {
+      "sha256": "f91f0d426176c7b009ae785b18fade2b9127d2dd95f9856afa0ccc87f29656ac",
+      "size": 1686820
+    },
+    "artifacts/models/liu_cnn.pth": {
+      "sha256": "91bb77d5101842760c0910ad76ea4d6d3794eb3ccfa9818816aa66c154b7c3cb",
+      "size": 8341
+    },
+    "artifacts/models/liu_fault_family_rf.joblib": {
+      "sha256": "ea874003120cb9def34e8100ee104ae832336aac369bcf05860f62ef48f33b2f",
+      "size": 9803026
+    },
+    "artifacts/models/liu_gru.pth": {
+      "sha256": "8f0439c1791ba8eed2f0368a38565ebac0cfb3f7d7d3a4db092896309b9b8284",
+      "size": 13653
+    },
+    "artifacts/models/liu_iforest.joblib": {
+      "sha256": "c7447359bd9836eff69cca566405273b296997d714acdf5135674d15a9b2ed03",
+      "size": 3283933
+    },
+    "artifacts/models/liu_rf.joblib": {
+      "sha256": "d2870fec4781a48f9fb2cc3a48ffaf227c2c78768755231c99ef9f5e44e5d937",
+      "size": 2669625
+    },
+    "artifacts/models/liu_scaler.joblib": {
+      "sha256": "58e23d964ddb948c26c894b7209716535bc442c136e84fa71f74d2f7c40aa9da",
+      "size": 823
+    },
+    "artifacts/models/toyota_monitor_G1_corrected.joblib": {
+      "sha256": "a22d183e46bd23eae93bb85625e2d21650a16e322d65323638ddc5749ea464ea",
+      "size": 1738789
+    },
+    "artifacts/models/ved_ice_candidate_monitor.joblib": {
+      "sha256": "a8595b97ac0ee48f7ee657dd2ed7056f5c118e061db4a6a7a8b39d0025a960a4",
+      "size": 1556238
+    },
+    "reports/DATASET_COMPATIBILITY.md": {
+      "sha256": "e6bfbedb51ba9bb701547107faf829e8b6183ef8e27de52ebf518d981b7f11c3",
+      "size": 1700
+    },
+    "reports/EXPERIMENT_REPORT.md": {
+      "sha256": "4e9372e5a1a35e44f30c8b9e1f2e1573a5e0e196727d506098335a07a22552c8",
+      "size": 3937
+    },
+    "reports/EXTENDED_EXPERIMENT_REPORT.md": {
+      "sha256": "2702ca7103348e07625e92ffd15ffbf0c3745cb8488625d1db1c63e442f40380",
+      "size": 5085
+    },
+    "reports/G1_Toyota_Report.md": {
+      "sha256": "a7e3601520fe8a2425aea30b6c1d0e52075cf7459d2efe6a4a0e06439afd4411",
+      "size": 10540
+    },
+    "reports/G1_drive9_raw_before_after_full_27_columns.json": {
+      "sha256": "091b758ce6ca9cca451a8959cb9c7ca28c9da43b5354f9beef869fe23305d17d",
+      "size": 12860
+    },
+    "reports/G1_quarantined_legacy_artifact_evidence.json": {
+      "sha256": "f3cb528000e0a9a4eda9b9e345d1e8631709863c26100d25974dd23f0105f368",
+      "size": 3053
+    },
+    "reports/G1_toyota_129_field_and_range_inventory.csv": {
+      "sha256": "16537850b3771f60d7b8f8a9f1cfdf5da1cc2818bedd3f2f9c370f1ef7fb3322",
+      "size": 8963
+    },
+    "reports/G1_toyota_drive9_first3_before_after.csv": {
+      "sha256": "cd5661c54081408b07b1963063191c2d259391882e596dec011e1bd2dc0272a4",
+      "size": 777
+    },
+    "reports/G1_toyota_failed_recordings.json": {
+      "sha256": "5a5b8c37e5d1ff2629513e1d96c39583e64f810e3f68e56da39396076d6dec43",
+      "size": 144
+    },
+    "reports/G1_toyota_raw_contract_audit.json": {
+      "sha256": "9ab0cece7d5f562239f943231d9ff431eef8f4281fcc156786a197ecc3c74df9",
+      "size": 372266
+    },
+    "reports/INDEPENDENT_DEEP_AUDIT_2026-11-20.md": {
+      "sha256": "7488c2ed6149888cdcba26b04361f1c6aa9efa7b02fab62ad700026e60d5106d",
+      "size": 14123
+    },
+    "reports/INVALIDATED_replay_toyota_drive1.csv": {
+      "sha256": "2c3b3baa11845453722a5800f2566c718517106532515b8b5f6039e5322e48ed",
+      "size": 67428
+    },
+    "reports/INVALIDATED_replay_toyota_drive1.json": {
+      "sha256": "3f0bc48a6dea5600b6c4f086652f6bec63b54ef32f6d5abd50663b49876b97e4",
+      "size": 557
+    },
+    "reports/INVALIDATED_toyota_anomaly_by_regime.png": {
+      "sha256": "5c0371bd97276b52fe3626cc53c93f74bd981d4c5bb091970ba2d4adc46bd7cb",
+      "size": 31086
+    },
+    "reports/INVALIDATED_toyota_metrics.json": {
+      "sha256": "f15e1d5b3b73f2a219d870bae3520e053019c53d4f54304dc39fd35cdf0e96f2",
+      "size": 4551
+    },
+    "reports/INVALIDATED_toyota_regime_results.csv": {
+      "sha256": "68b8cfcba170d6debf6751e9518d290ee8e88815b6641752aa5cdd23795a0866",
+      "size": 407
+    },
+    "reports/INVALIDATED_toyota_session_results.csv": {
+      "sha256": "c2f2fc758566280e7049a8851a901afe1086caf84dd1631298b90c7fa67fded8",
+      "size": 1227
+    },
+    "reports/RELEASE_NOTES_MILESTONE_2.md": {
+      "sha256": "e3b0e00015d265fb8aa0e91613773324ffe05ada8fe5a04c06d3b60dda277e10",
+      "size": 1677
+    },
+    "reports/VALIDATION_SUMMARY.md": {
+      "sha256": "9a84ae6807fd06a675ed750fb314659905f1c00e2567f1abb8854bd62fcf213b",
+      "size": 1216
+    },
+    "reports/liu_classical_metrics.json": {
+      "sha256": "2f701c96356b915673b4d17df2b8d6f8186a9bcf04cee8ead5c6eb11a0f92e5e",
+      "size": 27196
+    },
+    "reports/liu_diagnosis_metrics.json": {
+      "sha256": "20c52d0ade3383cf8ca0935a0362b4b30f9ac6f0640f53b634efcb46d2b8abec",
+      "size": 3780
+    },
+    "reports/liu_dl_metrics.json": {
+      "sha256": "c3e0d937765fd48dab4653c8996b21961b85bdc6cc8d95a2a4133bc9be94f8f5",
+      "size": 13131
+    },
+    "reports/liu_nominal_split_robustness.png": {
+      "sha256": "d0641d98ddbf2452a7dce5265f3fdcb424bbb779a9a43c5b93610cf40f6cb374",
+      "size": 60281
+    },
+    "reports/liu_provenance.json": {
+      "sha256": "51cbf579c42eefe485005ae5aa0eb4b86b9056ed556698742b36e79fff97494a",
+      "size": 8027
+    },
+    "reports/liu_robustness_metrics.json": {
+      "sha256": "e0841b8f00bafcd81f2195f89c0efbaa99920976b77607768618d1277f891bda",
+      "size": 4619
+    },
+    "reports/liu_test_predictions.csv.gz": {
+      "sha256": "c1024adf8d9ee616dd9b3132008f0b51de304b4e89967cb00ade7a5f4f11a230",
+      "size": 10980469
+    },
+    "reports/recovery_audit.json": {
+      "sha256": "b8075095cbef47e50b516d55e69529ce00368cf2995383ee97af84e5a3aaf664",
+      "size": 862
+    },
+    "reports/replay_liu_wltp_iml_6mm.csv": {
+      "sha256": "96b8221ae14d897f635e66894e3b9e7332dd6b38f0e607cd8b94c891ca7d2d87",
+      "size": 995834
+    },
+    "reports/replay_liu_wltp_iml_6mm.json": {
+      "sha256": "30c7af3e48116dc67cbfe284e9ba1bc46c6979c3b7a748c641b98adb9e7f6acd",
+      "size": 1656
+    },
+    "reports/replay_toyota_drive1.csv": {
+      "sha256": "bea9d24f718d44f447a62e328bd68042f559b9e541f7b63e81c1e2740aa66bbc",
+      "size": 67438
+    },
+    "reports/replay_toyota_drive1.json": {
+      "sha256": "b0a4a1657841d08daf6c24c8436fbc0eb02850aa4ca0385ebbc0a1404253d385",
+      "size": 764
+    },
+    "reports/replay_wltp_iml_6mm_cnn.csv": {
+      "sha256": "40c308a34fe416a04fa702b5c746c6cced8c83f1dcf6007a6dcc235d1222fd90",
+      "size": 372068
+    },
+    "reports/split_manifest.json": {
+      "sha256": "eb72d8d3a7b7560af254d5df7c984ce6fb4118779d8ced824535c0a5cd351ee0",
+      "size": 1908
+    },
+    "reports/toyota_corrected_parser_audit.json": {
+      "sha256": "deef6b7cc64397bbe6dd102aa7d751331bf2d994dda1978767294dc7cd326b8b",
+      "size": 6346
+    },
+    "reports/toyota_metrics.json": {
+      "sha256": "514a07177513f71fff681492a643c5e747bc7fbbd4efd1fd9e4598aaf7d37f58",
+      "size": 5186
+    },
+    "reports/toyota_regime_results.csv": {
+      "sha256": "78dad00bef16b92104457c6bb3849417f0854931c7c464ea27c46c923718301f",
+      "size": 504
+    },
+    "reports/toyota_session_results.csv": {
+      "sha256": "427f5eecd83675e04bc340a5fd4415db0c3838822c86dfbc2ecc41aeabd235b5",
+      "size": 2218
+    },
+    "reports/ved_example_eligible_input.csv": {
+      "sha256": "65bb5ab9f3feee60fe355da62f9834326527d09bbd37f0264adef5c64500585b",
+      "size": 6232
+    },
+    "reports/ved_example_eligible_predictions.csv": {
+      "sha256": "dd11807266d7b58e3adb1ebae67d8d92126415a2f017f2d28deb9a5adc156adc",
+      "size": 3780
+    },
+    "reports/ved_first_run_core.json": {
+      "sha256": "959b4643ff77908edd329a4c0f5be5a1c18c6abcc44dcf2216c93d7437a8cded",
+      "size": 964
+    },
+    "reports/ved_heldout_vehicle_results.csv": {
+      "sha256": "c3fe5b4804ce3c04337310f997c93dfde333b1f18f01cbcf5700fdaa31ad4fd3",
+      "size": 683
+    },
+    "reports/ved_metrics.json": {
+      "sha256": "1f3b77aa9e0900f2b66576cae53252438ab37a5058aab7afa869169210dee582",
+      "size": 8903
+    },
+    "reports/ved_vehicle_eligibility.json": {
+      "sha256": "8fdc29cfd0f95c7910e1a504e1fbf7cef03fe75ac4439c947ef52646134a8693",
+      "size": 47154
+    },
+    "reports/ved_weekly_inventory.csv": {
+      "sha256": "ba5e11fc256e63d4a05f491ab5b6e20f087918751d7ccbf17090dd9e006cbc2a",
+      "size": 908
+    },
+    "requirements-executed-environment.txt": {
+      "sha256": "696802e4dbf8e5bba7a4d2b5a9fc9cfc16cf5ee3888c10c469da2e42b7c565cb",
+      "size": 187
+    },
+    "requirements.txt": {
+      "sha256": "e45fcd92af9713915239d8669a61af79507f9fb460d9ee8767477287f087b706",
+      "size": 146
+    },
+    "scripts/audit_toyota_g1.py": {
+      "sha256": "559fc2c3c5fe50c023541eabae06939984346d7e484e0735445378cad23dda68",
+      "size": 8659
+    },
+    "scripts/inspect_and_split.py": {
+      "sha256": "a1bf338761dc37c68354bf35fcb060ec457b410f02818687255c3fdf32966d1a",
+      "size": 1024
+    },
+    "scripts/replay_liu.py": {
+      "sha256": "e04e2d0c0b12929edffd9d5ed3d5c7f7a88d248940beba703f8fe63e38fc7334",
+      "size": 2882
+    },
+    "scripts/replay_unified.py": {
+      "sha256": "379ba9fd0eedc9f3b192062e51abafaa8635c7162ee1270b564428ae9c732c59",
+      "size": 1540
+    },
+    "scripts/train_classical.py": {
+      "sha256": "cc9ffa7025ecc7160751f8d02dce6fc2d0a7f68915089acb1fe8f62fd80cfa2e",
+      "size": 10173
+    },
+    "scripts/train_dl.py": {
+      "sha256": "26194cb2c5ac6e985e6d1e8c3e52729d46964dce397bbe6e5813ddf6555f30da",
+      "size": 7916
+    },
+    "scripts/train_liu_extended.py": {
+      "sha256": "91aaf47ddf66e453318cef2f3b9998a81157d133ebc735f29d76e64992e4bb1e",
+      "size": 8152
+    },
+    "scripts/train_toyota.py": {
+      "sha256": "02a760ff0eea632e0554cc31efbee8ebd3ca9e0e4e3b7e97528348bfe014b1e6",
+      "size": 6161
+    },
+    "scripts/train_ved.py": {
+      "sha256": "5a01f8897d6d9e1eef27a83c332520f29e60d243d786a57b310118c5960397ac",
+      "size": 6398
+    },
+    "scripts/verify_milestone.py": {
+      "sha256": "f5e587f0578bb6d1fc6107efc9994fc60b3a93493cfc2c3996fce667f7571639",
+      "size": 2123
+    },
+    "src/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "src/adapters/__init__.py": {
+      "sha256": "ed42bd9c7b6129e427d283de281a5e372264f23df7bf72e97af3d3c207fab303",
+      "size": 52
+    },
+    "src/adapters/toyota.py": {
+      "sha256": "d51ed3ac6594ec98ae24c1286eab149a33902d77d03aff9d4f478cf894283eea",
+      "size": 2844
+    },
+    "src/adapters/ved.py": {
+      "sha256": "44b3dd94c61d1d2037a692cf803ace41334392ce344a73b2308e3faa508cbcfb",
+      "size": 3140
+    },
+    "src/api.py": {
+      "sha256": "14805e51e580c30df61d84e9774c3e55732c3a60d6df0193f4795ffd9d57baa4",
+      "size": 1372
+    },
+    "src/evaluation.py": {
+      "sha256": "734d517e7b4a8d1fee88f671a17f6acb138a893a065c7a1a4c5c0a7f3fdf78ce",
+      "size": 2977
+    },
+    "src/inference.py": {
+      "sha256": "2d2d0c56e4838db3238d2892a677efbba856683db1ac8b31d79c0d67dc36ea35",
+      "size": 5594
+    },
+    "src/liu.py": {
+      "sha256": "aa4cab8fbfe6d8ef58ea95fba747683a8c488aa28fb52d25ef964a0e4fec73a1",
+      "size": 6185
+    },
+    "src/obd_interface.py": {
+      "sha256": "1f33ef9bcf2affc98cb4483e15be4384f7c126f01fe9171b1a2b54b2b5365db5",
+      "size": 865
+    },
+    "src/static/dashboard.html": {
+      "sha256": "bcc155e9bd0dd1aa1500231b254a9f693fa1edd77c622f36c2466a8fad24a55d",
+      "size": 5302
+    },
+    "src/temporal.py": {
+      "sha256": "8ee6a38f5820ccf66b76b51924891d7fa1b3e7d81bb2b7ebcaac9b730b54382c",
+      "size": 2520
+    },
+    "tests/test_integrity.py": {
+      "sha256": "19463fabc1bdce701362632a5882dd7934a8e3b7b555b75fb6250531198bdbe4",
+      "size": 1751
+    },
+    "tests/test_onset_parser.py": {
+      "sha256": "2a4c938a581e5fe42438d069c0e658bbbafbfb913f6b3ffb5f999656a590f46f",
+      "size": 1033
+    },
+    "tests/test_research_extension.py": {
+      "sha256": "1ce5a4751e5737c8cb203515956ce4137e6785556685dad2255c1baa097692a5",
+      "size": 5596
+    },
+    "tests/test_saved_artifacts.py": {
+      "sha256": "94fae9fe32499f4dbdb9b058da11fd115779c0e8800e661c262fe0f6b1bac8d7",
+      "size": 902
+    },
+    "tests/test_temporal.py": {
+      "sha256": "e93e2bae10e1dbf3cc29db3cb24b7357da944fd48101e1b07a07d0ea04651b9b",
+      "size": 1755
+    },
+    "tests/test_toyota_g1.py": {
+      "sha256": "61a16111641c97a57fd9207b48fce52d24bba469a7065e9415f4f62d09ed616b",
+      "size": 6437
+    }
+  }
+}

@@ -1,0 +1,12 @@
+WINDOW_DATASETS 26894 53601 53548
+DL_TRAIN_START cnn parameters 1297
+DL_EPOCH cnn 1 train_loss 0.48231
+DL_EPOCH cnn 2 train_loss 0.39299
+DL_EPOCH cnn 3 train_loss 0.36304
+DL_RESULT cnn macro_f1 0.53728 bal_acc 0.54804 fault_f1 0.8345 normal_recall 0.29331
+DL_TRAIN_START gru parameters 2617
+DL_EPOCH gru 1 train_loss 0.49026
+DL_EPOCH gru 2 train_loss 0.40034
+DL_EPOCH gru 3 train_loss 0.36084
+DL_RESULT gru macro_f1 0.50224 bal_acc 0.5464 fault_f1 0.75104 normal_recall 0.43302
+DL_EXECUTION_COMPLETED 9.5 sec

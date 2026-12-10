@@ -1,0 +1,13 @@
+test_all_129_csv_headers_are_27_fields (test_toyota_g1.ToyotaG1Regression.test_all_129_csv_headers_are_27_fields) ... ok
+test_corrected_api_inference_uses_new_only (test_toyota_g1.ToyotaG1Regression.test_corrected_api_inference_uses_new_only) ... ok
+test_drive9_raw_columns_restored_no_implicit_index (test_toyota_g1.ToyotaG1Regression.test_drive9_raw_columns_restored_no_implicit_index) ... ok
+test_each_recording_rpm_coolant_voltage_at_least_95percent_valid (test_toyota_g1.ToyotaG1Regression.test_each_recording_rpm_coolant_voltage_at_least_95percent_valid) ... ok
+test_every_csv_row_width_27_or_28_and_disclose_upstream_failures (test_toyota_g1.ToyotaG1Regression.test_every_csv_row_width_27_or_28_and_disclose_upstream_failures) ... ok
+test_old_artifacts_quarantined_and_registry_never_serves_them (test_toyota_g1.ToyotaG1Regression.test_old_artifacts_quarantined_and_registry_never_serves_them) ... ok
+test_same_exact_recording_disjoint_splits (test_toyota_g1.ToyotaG1Regression.test_same_exact_recording_disjoint_splits) ... ok
+test_two_incomplete_source_rows_detected_and_train_imputer_used (test_toyota_g1.ToyotaG1Regression.test_two_incomplete_source_rows_detected_and_train_imputer_used) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 5.387s
+
+OK

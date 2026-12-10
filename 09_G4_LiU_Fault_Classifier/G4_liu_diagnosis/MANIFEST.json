@@ -1,0 +1,217 @@
+{
+  "package": "G4_LiU_only",
+  "data_not_included": "trainingdata.zip",
+  "file_count": 42,
+  "files": [
+    {
+      "path": "G4_STATUS.md",
+      "bytes": 2217,
+      "sha256": "9e84190a40bf4b4f173860d70652d52384320cce4e8245449c7e81809eacea82"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1456,
+      "sha256": "d58abe03ea7d09981ea477917f5226e61af90342aef58b3a025101f602bac5e2"
+    },
+    {
+      "path": "artifacts/LOMO_085_RF10.joblib",
+      "bytes": 1016634,
+      "sha256": "4d9a930d248afbea725256539ad1b023edc7a84d6c19fbcb6bdd2c84474b0023"
+    },
+    {
+      "path": "artifacts/LOMO_085_RF10_residual.joblib",
+      "bytes": 1138041,
+      "sha256": "9c55b4565961d5a3995e793f976a2ecd248e911a2e6757a69fc15af05ddcbccd"
+    },
+    {
+      "path": "artifacts/LOMO_085_tinyCNN.pth",
+      "bytes": 11137,
+      "sha256": "99d245cbc69577c258c3b74ed4186c031988451d9916409047ecd8461855fd5a"
+    },
+    {
+      "path": "artifacts/LOMO_090_RF10.joblib",
+      "bytes": 846997,
+      "sha256": "1c823dc4a9a29a116fa32593457313884df27bd9f91445cd51473e3ec3d1667f"
+    },
+    {
+      "path": "artifacts/LOMO_090_RF10_residual.joblib",
+      "bytes": 1038844,
+      "sha256": "f7c2de57ade2929be52d92e6b7b6502ab16e03390f5eef23e3af0a02085c4210"
+    },
+    {
+      "path": "artifacts/LOMO_090_tinyCNN.pth",
+      "bytes": 11137,
+      "sha256": "d21c06f82de2433f5547a280ccfd5245b96eb5797467448e2bd54a7aa747a914"
+    },
+    {
+      "path": "artifacts/LOMO_095_RF10.joblib",
+      "bytes": 740099,
+      "sha256": "01c25402f9e19344ef7b8138a26f80f056e277102c96f9eec009636a33f5e59a"
+    },
+    {
+      "path": "artifacts/LOMO_095_RF10_residual.joblib",
+      "bytes": 887894,
+      "sha256": "9861f3640c52b25fd13364609cb5cf90ae4d5f8cba45dc287b096034632a3045"
+    },
+    {
+      "path": "artifacts/LOMO_095_tinyCNN.pth",
+      "bytes": 11137,
+      "sha256": "7b02a5c2ddc4839c67f1cd6fbba9d508e862048c3dceedf9f3731d9ff3bd4c01"
+    },
+    {
+      "path": "artifacts/LOMO_105_RF10.joblib",
+      "bytes": 804357,
+      "sha256": "7f610578b3dfe8978153bfb211bb69eb576a84b464925d1e1610e1036cae55b1"
+    },
+    {
+      "path": "artifacts/LOMO_105_RF10_residual.joblib",
+      "bytes": 1011586,
+      "sha256": "a4fae2e4b4999fab0a282252721aaf0346f56b8531519e89503bb77f0d0379d2"
+    },
+    {
+      "path": "artifacts/LOMO_105_tinyCNN.pth",
+      "bytes": 11137,
+      "sha256": "b7deae18abd33e7d8c8a96d3dee5a7a9e50947e7c7531d9459797e012fca03ee"
+    },
+    {
+      "path": "artifacts/LOMO_110_RF10.joblib",
+      "bytes": 946785,
+      "sha256": "0bc3da24f0f2946faebf730837987669b7e04a74384ca4e9de7b8e49b06ffd4e"
+    },
+    {
+      "path": "artifacts/LOMO_110_RF10_residual.joblib",
+      "bytes": 1178552,
+      "sha256": "d5fcb9fece895b041ba6776211a2d802a68cf2a63af673f603ff675de4733b08"
+    },
+    {
+      "path": "artifacts/LOMO_110_tinyCNN.pth",
+      "bytes": 11137,
+      "sha256": "9a5bbccc7c9dab14e4215cdc421259cdeb79698ce2493cd5ee1e7a1e16ea99d0"
+    },
+    {
+      "path": "artifacts/LOMO_115_RF10.joblib",
+      "bytes": 1039974,
+      "sha256": "eec493e304c77c818af9c3b39bd81b4e862d29a320fcb1ac45be14afba87c382"
+    },
+    {
+      "path": "artifacts/LOMO_115_RF10_residual.joblib",
+      "bytes": 1218062,
+      "sha256": "47109726e1d4acea3ce8ef4b614f5db5a27cff933bb20df9234d39ceba10fd8b"
+    },
+    {
+      "path": "artifacts/LOMO_115_tinyCNN.pth",
+      "bytes": 11137,
+      "sha256": "3b3a9ae9d5e306c955d768330893bbc4909deb0d41b8c570e340cd3992f54fd5"
+    },
+    {
+      "path": "logs/G4_tests.log",
+      "bytes": 1226,
+      "sha256": "86bc275321d00e2d0540765437ac607d5d5b8f0a99306080362f6e7c833fe070"
+    },
+    {
+      "path": "logs/G4_training_and_evaluation.log",
+      "bytes": 1025,
+      "sha256": "3403394fdccaf7abbde8301a77601cd3aeba74bddb9a67cde2579a11c077a042"
+    },
+    {
+      "path": "logs/exit_code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/G4_REPORT.md",
+      "bytes": 10757,
+      "sha256": "67464990eaa6453b52602e68415c7baed0735926022c4bcfe2d036421a87c626"
+    },
+    {
+      "path": "reports/G4_exact_recording_splits.json",
+      "bytes": 7244,
+      "sha256": "4e9b65ef7fed4aebbd042460e93c9a9dd6458a71614e36bcc1ae3c123211b593"
+    },
+    {
+      "path": "reports/G4_execution_summary.json",
+      "bytes": 10125,
+      "sha256": "e20cbb37e3b1d6b7036bccfa72e6259233e8caae25f551724e0fea725922f911"
+    },
+    {
+      "path": "reports/G4_family_counts_and_recalls.csv",
+      "bytes": 1086,
+      "sha256": "2f567397cf2cc9d340af232264c61141704f706bc59a0ffa8032be9287ecaec3"
+    },
+    {
+      "path": "reports/G4_fold_metrics_confusions.json",
+      "bytes": 30570,
+      "sha256": "c2e396d34207b3128c8bc690f64981fee48ff2ed181ae092d031521b4b3f0d95"
+    },
+    {
+      "path": "reports/G4_per_recording_postonset.csv",
+      "bytes": 17736,
+      "sha256": "7373e9075d3b697122a133573160a857010d623d1f9219d45e179f5953ed338f"
+    },
+    {
+      "path": "reports/G4_random_chance_baseline.json",
+      "bytes": 286,
+      "sha256": "e45b9d2b10f80848e36b1096be08c7980865bb2d4719c3e5140b600f98931b87"
+    },
+    {
+      "path": "reports/G4_source_inventory.json",
+      "bytes": 7307,
+      "sha256": "08e508154cf4f282b8fb9197bfcc8d4b41ed4bd73fdb9dd57d5f8c9bc4c5d102"
+    },
+    {
+      "path": "reports/G4_unknown_family_rejection.csv",
+      "bytes": 3897,
+      "sha256": "a23f5cb6f4185608c6344f860a53ddf11a64fd01e261ff4f537bc19f2b57d9e6"
+    },
+    {
+      "path": "reports/G4_unknown_family_splits.json",
+      "bytes": 7851,
+      "sha256": "0688b673442e1363dd3d3b93d662b83ce2445b27c4961abbd8027305a0cfe451"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 45,
+      "sha256": "5ca84a94cb93361ee00c84cdcf3e2a37253752d8372ec10ca123020bfec46778"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/build_report.py",
+      "bytes": 13262,
+      "sha256": "a52c351edec7bfaa0bf772fcb74fec931259486bcfddb12d7a65448ed38cd735"
+    },
+    {
+      "path": "scripts/package_g4.py",
+      "bytes": 1258,
+      "sha256": "5b64d7f88a71b3cd127dc560d1d7faa6b8e4b23e521363b691be182173b1d5cb"
+    },
+    {
+      "path": "scripts/run_g4.py",
+      "bytes": 13119,
+      "sha256": "8ed7d99cff60d5533d3daa34ba525e32f3bd2a49c934673c1e4db842f820edb3"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/g4.py",
+      "bytes": 8278,
+      "sha256": "57e1653863ea49407ae5b03e4a4398e2342a112e0bbb75e199ae592d38eba69c"
+    },
+    {
+      "path": "src/liu.py",
+      "bytes": 6185,
+      "sha256": "aa4cab8fbfe6d8ef58ea95fba747683a8c488aa28fb52d25ef964a0e4fec73a1"
+    },
+    {
+      "path": "tests/test_g4.py",
+      "bytes": 6313,
+      "sha256": "83cfdbdc944c9a08859bc6814862bcb6fa8c2a76e5cab10924ab4265213eb62f"
+    }
+  ]
+}

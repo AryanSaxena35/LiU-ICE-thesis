@@ -1,0 +1,56 @@
+{
+  "recordings": 129,
+  "rows": 304299,
+  "per_file_dominant_widths": {
+    "24": 1,
+    "27": 7,
+    "28": 121
+  },
+  "row_field_widths": {
+    "17": 1,
+    "18": 1,
+    "23": 1,
+    "24": 2287,
+    "27": 13472,
+    "28": 288537
+  },
+  "schema_failing_recordings": [
+    "idle1.csv",
+    "live16.csv",
+    "live6.csv",
+    "ufpe4.csv"
+  ],
+  "range_failing_recordings": [],
+  "missing_selected_features": [
+    {
+      "recording": "idle1.csv",
+      "row_zero_based": 1212,
+      "sensor": "INTAKE_AIR_TEMP ()"
+    },
+    {
+      "recording": "idle1.csv",
+      "row_zero_based": 1212,
+      "sensor": "TIMING_ADVANCE ()"
+    },
+    {
+      "recording": "idle1.csv",
+      "row_zero_based": 1212,
+      "sensor": "CONTROL_MODULE_VOLTAGE ()"
+    },
+    {
+      "recording": "live16.csv",
+      "row_zero_based": 3081,
+      "sensor": "INTAKE_AIR_TEMP ()"
+    },
+    {
+      "recording": "live16.csv",
+      "row_zero_based": 3081,
+      "sensor": "TIMING_ADVANCE ()"
+    },
+    {
+      "recording": "live16.csv",
+      "row_zero_based": 3081,
+      "sensor": "CONTROL_MODULE_VOLTAGE ()"
+    }
+  ]
+}

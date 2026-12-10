@@ -1,0 +1,15 @@
+test_calibration_rejects_fault_session (test_g2.G2.test_calibration_rejects_fault_session) ... ok
+test_event_post_onset_only (test_g2.G2.test_event_post_onset_only) ... ok
+test_executed_artifacts_and_calibration (test_g2.G2.test_executed_artifacts_and_calibration) ... ok
+test_manifest_complete (test_g2.G2.test_manifest_complete) ... ok
+test_nominal_only_threshold_with_budget (test_g2.G2.test_nominal_only_threshold_with_budget) ... ok
+test_poisson_ci_when_zero (test_g2.G2.test_poisson_ci_when_zero) ... ok
+test_post_onset_detection_latency (test_g2.G2.test_post_onset_detection_latency) ... ok
+test_pre_onset_alert_continuity_is_not_detection (test_g2.G2.test_pre_onset_alert_continuity_is_not_detection) ... ok
+test_splits_no_overlap_and_magnitude (test_g2.G2.test_splits_no_overlap_and_magnitude) ... ok
+test_time_only_needed_for_all_models (test_g2.G2.test_time_only_needed_for_all_models) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.275s
+
+OK

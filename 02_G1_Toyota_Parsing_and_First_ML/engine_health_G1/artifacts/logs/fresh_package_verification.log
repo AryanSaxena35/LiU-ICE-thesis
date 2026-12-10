@@ -1,0 +1,204 @@
+COMMAND /opt/pyvenv/bin/python -m unittest discover -s tests -v
+RETURN_CODE 0
+test_41_and_38 (test_integrity.IntegrityTests.test_41_and_38) ... ok
+test_intake_leak_onset (test_integrity.IntegrityTests.test_intake_leak_onset) ... ok
+test_persistence (test_integrity.IntegrityTests.test_persistence) ... ok
+test_split_disjoint (test_integrity.IntegrityTests.test_split_disjoint) ... ok
+test_trivial_baseline (test_integrity.IntegrityTests.test_trivial_baseline) ... ok
+test_leak_alias (test_onset_parser.MetadataParserTests.test_leak_alias) ... ok
+test_missing_or_malformed_onset_rejected (test_onset_parser.MetadataParserTests.test_missing_or_malformed_onset_rejected) ... ok
+test_api_health_models_and_reject_incompatible (test_research_extension.IntegrationTests.test_api_health_models_and_reject_incompatible) ... ok
+test_api_valid_toyota_payload (test_research_extension.IntegrationTests.test_api_valid_toyota_payload) ... ok
+test_fuel_status_not_guessed (test_research_extension.IntegrationTests.test_fuel_status_not_guessed) ... ok
+test_liu_diagnosis_always_experimental (test_research_extension.IntegrationTests.test_liu_diagnosis_always_experimental) ... ok
+test_model_registry_loads_all_three (test_research_extension.IntegrationTests.test_model_registry_loads_all_three) ... ok
+test_read_only_obd_replay_contract (test_research_extension.IntegrationTests.test_read_only_obd_replay_contract) ... ok
+test_toyota_missing_sensor_fails_closed (test_research_extension.IntegrationTests.test_toyota_missing_sensor_fails_closed) ... ok
+test_toyota_nonfinite_rejected (test_research_extension.IntegrationTests.test_toyota_nonfinite_rejected) ... ok
+test_toyota_raw_headers_inference (test_research_extension.IntegrationTests.test_toyota_raw_headers_inference) ... ok
+test_toyota_recording_stratification (test_research_extension.IntegrationTests.test_toyota_recording_stratification) ... ok
+test_ved_known_ice_candidate_allowed_with_disclaimer (test_research_extension.IntegrationTests.test_ved_known_ice_candidate_allowed_with_disclaimer) ... ok
+test_ved_rejects_mismatched_vehicle_id (test_research_extension.IntegrationTests.test_ved_rejects_mismatched_vehicle_id) ... ok
+test_ved_rejects_unknown_vehicle (test_research_extension.IntegrationTests.test_ved_rejects_unknown_vehicle) ... ok
+test_ved_streaming_handles_split_rows (test_research_extension.IntegrationTests.test_ved_streaming_handles_split_rows) ... ok
+test_classical_models_load (test_saved_artifacts.SavedArtifactTests.test_classical_models_load) ... ok
+test_dl_checkpoints_load (test_saved_artifacts.SavedArtifactTests.test_dl_checkpoints_load) ... ok
+test_causal_model_shapes (test_temporal.TemporalTests.test_causal_model_shapes) ... ok
+test_causality (test_temporal.TemporalTests.test_causality) ... ok
+test_no_windows_cross_sessions (test_temporal.TemporalTests.test_no_windows_cross_sessions) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.487s
+
+OK
+
+
+COMMAND /opt/pyvenv/bin/python scripts/verify_milestone.py
+RETURN_CODE 0
+REQUIRED_ARTIFACTS_PRESENT 21
+THREE_DOMAIN_MODELS_LOADABLE
+REPORTED_DATASET_COUNTS_AND_SPLITS_VERIFIED
+MILESTONE_VERIFY_PASS
+
+
+COMMAND /opt/pyvenv/bin/python scripts/replay_unified.py --dataset toyota --data-zip /mnt/data/carOBD-master.zip --session drive1 --output reports/package_replay_toyota.csv
+RETURN_CODE 0
+{
+  "execution_status": "EXECUTED",
+  "csv": "reports/package_replay_toyota.csv",
+  "summary": {
+    "dataset": "toyota",
+    "source_scope": "Toyota carOBD real-car unlabeled",
+    "task": "unlabeled_anomaly_monitor",
+    "samples": 2709,
+    "flagged_samples": 0,
+    "flagged_fraction": 0.0,
+    "distinct_alarm_events": 0,
+    "event_start_indices": [],
+    "threshold": 0.17120275569621632,
+    "sample_rate_status": "not established by this inference interface",
+    "limitations": [
+      "An alert is NOT a confirmed mechanical failure.",
+      "No sensor schema is transferred across different source domains.",
+      "Hardware/vehicle deployment is NOT validated."
+    ]
+  }
+}
+
+
+COMMAND /opt/pyvenv/bin/python scripts/replay_unified.py --dataset ved --csv reports/ved_example_eligible_input.csv --vehicle-id 8 --output reports/package_replay_ved.csv
+RETURN_CODE 0
+{
+  "execution_status": "EXECUTED",
+  "csv": "reports/package_replay_ved.csv",
+  "summary": {
+    "dataset": "ved",
+    "source_scope": "VED conventional ICE candidate (petrol NOT verified)",
+    "task": "unlabeled_anomaly_monitor",
+    "samples": 150,
+    "flagged_samples": 8,
+    "flagged_fraction": 0.05333333333333334,
+    "distinct_alarm_events": 0,
+    "event_start_indices": [],
+    "threshold": 0.08244715797586617,
+    "sample_rate_status": "not established by this inference interface",
+    "limitations": [
+      "An alert is NOT a confirmed mechanical failure.",
+      "No sensor schema is transferred across different source domains.",
+      "Hardware/vehicle deployment is NOT validated."
+    ]
+  }
+}
+
+
+COMMAND /opt/pyvenv/bin/python scripts/replay_unified.py --dataset liu --data-zip /mnt/data/trainingdata.zip --session wltp_f_iml_6mm --output reports/package_replay_liu.csv
+RETURN_CODE 0
+{
+  "execution_status": "EXECUTED",
+  "csv": "reports/package_replay_liu.csv",
+  "summary": {
+    "dataset": "liu",
+    "source_scope": "LiU-ICE laboratory engine fault benchmark",
+    "task": "exploratory_binary_bench_fault_detection",
+    "samples": 36012,
+    "flagged_samples": 6240,
+    "flagged_fraction": 0.1732755748083972,
+    "distinct_alarm_events": 85,
+    "event_start_indices": [
+      10350,
+      10748,
+      12138,
+      12170,
+      12186,
+      12233,
+      13373,
+      13411,
+      15359,
+      15486,
+      15521,
+      15555,
+      16047,
+      16437,
+      16460,
+      16495,
+      16592,
+      16964,
+      16992,
+      17144,
+      17203,
+      17302,
+      18183,
+      18284,
+      18404,
+      18422,
+      18453,
+      18821,
+      19163,
+      19289,
+      20604,
+      20632,
+      20693,
+      20724,
+      20742,
+      20795,
+      21390,
+      21448,
+      22243,
+      23095,
+      23148,
+      23397,
+      23578,
+      23648,
+      23728,
+      23752,
+      23885,
+      24058,
+      24098,
+      24151,
+      24291,
+      24307,
+      24374,
+      24440,
+      24484,
+      24529,
+      24542,
+      24576,
+      24626,
+      24664,
+      24681,
+      24714,
+      24767,
+      24894,
+      25360,
+      25386,
+      26445,
+      26511,
+      26559,
+      27642,
+      27672,
+      27743,
+      28330,
+      28511,
+      29794,
+      29852,
+      29933,
+      30205,
+      30708,
+      31090,
+      32242,
+      32860,
+      33523,
+      33623,
+      34185
+    ],
+    "threshold": 0.7334735204119694,
+    "sample_rate_status": "not established by this inference interface",
+    "limitations": [
+      "An alert is NOT a confirmed mechanical failure.",
+      "No sensor schema is transferred across different source domains.",
+      "Hardware/vehicle deployment is NOT validated."
+    ],
+    "diagnostic_label_warning": "EXPLORATORY BENCHMARK ONLY: limited held-out macro F1, NOT verified car fault isolation."
+  }
+}
+

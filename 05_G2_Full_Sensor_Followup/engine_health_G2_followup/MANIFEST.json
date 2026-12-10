@@ -1,0 +1,146 @@
+{
+  "package_scope": "G2/G2b LiU-ICE full sensor coverage audit & residual rerun",
+  "number_of_files_excluding_manifest": 28,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2515,
+      "sha256": "60df3b680a986cde7be49440878e562ea28a7e0a594e8753f60a6007ef2228cd"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 1295,
+      "sha256": "90a101227670c3f2bf0edb117e2d5ab642db95ff6befd0a39152c61b5c2d1085"
+    },
+    {
+      "path": "artifacts/logs/G2_followup_unit_tests.log",
+      "bytes": 1113,
+      "sha256": "90e991fdda446940bee62155e9cb2158a3da4898a96b6ce3cbba42c86f8e7502"
+    },
+    {
+      "path": "artifacts/logs/G2_full_sensor_followup_run.log",
+      "bytes": 1931,
+      "sha256": "746993bcefd6ceb7b1c793e07fb4662a1d7f511604368a25a84eda1307eef88d"
+    },
+    {
+      "path": "artifacts/models/CYCLE_WLTP_to_FTP75_G2b_models.joblib",
+      "bytes": 1091034,
+      "sha256": "92b379fc7bf48268f801b4c48e24989fb2351728ca97b8c370503906448a965f"
+    },
+    {
+      "path": "artifacts/models/CYCLE_WLTP_to_FTP75_MAF_PIM_expanded_residuals.joblib",
+      "bytes": 1395,
+      "sha256": "46bb6e2104bd318c4b49170bdd01ef0b5997cb5404a3212819e3a822a5960ba3"
+    },
+    {
+      "path": "artifacts/models/LONO_1_ftp75city2_NF_G2b_models.joblib",
+      "bytes": 1130222,
+      "sha256": "4e8d30a77c92e53c9b5ccc68220f97ef325608d19f95ca54eb7ec3e41d5bbe5d"
+    },
+    {
+      "path": "artifacts/models/LONO_1_ftp75city2_NF_MAF_PIM_expanded_residuals.joblib",
+      "bytes": 1442,
+      "sha256": "4a44288b049028c1a66361af6762e1c6790468c6aec36b2e97972be5ad3294aa"
+    },
+    {
+      "path": "artifacts/models/LONO_2_wltp_NF_G2b_models.joblib",
+      "bytes": 1111976,
+      "sha256": "c3369a070f1dcd1b506c7ba8c4aa124d0ee2befa86231e9f479d2ccae2b1540e"
+    },
+    {
+      "path": "artifacts/models/LONO_2_wltp_NF_MAF_PIM_expanded_residuals.joblib",
+      "bytes": 1437,
+      "sha256": "faa83e77420d5a461753a8c9507f0b55c9d90fe51c4deed98e2b280b6a00c48d"
+    },
+    {
+      "path": "artifacts/models/LONO_3_wltp_NF_2_G2b_models.joblib",
+      "bytes": 1111976,
+      "sha256": "c3369a070f1dcd1b506c7ba8c4aa124d0ee2befa86231e9f479d2ccae2b1540e"
+    },
+    {
+      "path": "artifacts/models/LONO_3_wltp_NF_2_MAF_PIM_expanded_residuals.joblib",
+      "bytes": 1437,
+      "sha256": "faa83e77420d5a461753a8c9507f0b55c9d90fe51c4deed98e2b280b6a00c48d"
+    },
+    {
+      "path": "reports/G2_FOLLOWUP_REPORT.md",
+      "bytes": 10249,
+      "sha256": "20ca9581d2627a9157c438c546b8596dcfacbac0be7c59f918ec02f5a4d12ce0"
+    },
+    {
+      "path": "reports/expanded_full_sensor_metrics.json",
+      "bytes": 253311,
+      "sha256": "ce6f01e668659d825fb5f457b14d68a61b36d9451681f611b5a758fa042ade33"
+    },
+    {
+      "path": "reports/fault_family_detection.csv",
+      "bytes": 6135,
+      "sha256": "b2fe8a2213fba9c2c85fddbfe7be25ed03caa4a28afbb1f7382423c94be1434c"
+    },
+    {
+      "path": "reports/fold_model_summary.csv",
+      "bytes": 3693,
+      "sha256": "b3fefcc97eadb31d4112edabbc9cad9d263cbba7ee56337442c32ddcd7adb71c"
+    },
+    {
+      "path": "reports/per_recording.csv",
+      "bytes": 36300,
+      "sha256": "2ad23ed09aaf7ff68f7a0d56173b269670b945240c9461b2966e40fa21da6984"
+    },
+    {
+      "path": "reports/reference_G2b_executed_metrics.json",
+      "bytes": 414306,
+      "sha256": "f0edd14599987f8194984d243d415b3ff83d7aa989b62a86fca93381bed13157"
+    },
+    {
+      "path": "reports/source_G2b_exact_recording_splits.json",
+      "bytes": 6879,
+      "sha256": "9f65ffd14c2cb0be8aa8f396b0833f505164d9838a5f4674c960baa5db2ec963"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 82,
+      "sha256": "d0dba085f0c3d42055982ed6be231d9bcbf14a234f9f3670cdade10aeb4f93f3"
+    },
+    {
+      "path": "scripts/build_report.py",
+      "bytes": 8221,
+      "sha256": "8edb5295805f3808248bd361b6f4a86888070fc19a12603e8ec416cde0762547"
+    },
+    {
+      "path": "scripts/run_followup.py",
+      "bytes": 8930,
+      "sha256": "a6f22b79a21f0b66dcb537f63ebda13de750efb6ee28d4f9c06c7f102854b9c5"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 35,
+      "sha256": "7009096695affcaf9cbdc832007d5d19e45233e03db96da2c9fd61aec458ce8c"
+    },
+    {
+      "path": "src/expanded_residuals.py",
+      "bytes": 2758,
+      "sha256": "4deff12833633e965fd87c38e8b619b8e2cfaf9dabc1ea81ff602d1537f0a9b2"
+    },
+    {
+      "path": "src/g2b_models.py",
+      "bytes": 4260,
+      "sha256": "a7812092d382825a54dabc44736e18cafcc2cc96bdf8370829f8c2cfbfc1cb5d"
+    },
+    {
+      "path": "src/g2b_protocol.py",
+      "bytes": 9922,
+      "sha256": "028907d98a1aa5c84f0780d83db671df663f316557568e08e5fd989b0e8f9e0d"
+    },
+    {
+      "path": "src/liu.py",
+      "bytes": 6185,
+      "sha256": "aa4cab8fbfe6d8ef58ea95fba747683a8c488aa28fb52d25ef964a0e4fec73a1"
+    },
+    {
+      "path": "tests/test_followup.py",
+      "bytes": 4375,
+      "sha256": "4458b7752773e9228a7efe9a33fdca7cd8ec775b4bf679cbeb52290dac5e7036"
+    }
+  ]
+}

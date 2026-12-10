@@ -1,0 +1,171 @@
+{
+  "execution_status": "EXECUTED",
+  "task": "LiU-ICE fault family classification (NOT validated passenger car diagnosis)",
+  "classes": [
+    "normal",
+    "pic",
+    "pim",
+    "waf",
+    "iml"
+  ],
+  "features": [
+    "Intercooler_pressure",
+    "intercooler_temperature",
+    "intake_manifold_pressure",
+    "air_mass_flow",
+    "engine_speed",
+    "throttle_position",
+    "wastegate_position",
+    "injected_fuel_mass",
+    "ambient_pressure",
+    "ambient_temperature"
+  ],
+  "split": {
+    "train": [
+      "wltp_NF",
+      "ftp75city2_f_pic_085",
+      "ftp75city2_f_pic_090",
+      "ftp75city2_f_pic_095",
+      "ftp75city2_f_pim_085",
+      "ftp75city2_f_pim_090",
+      "ftp75city2_f_pim_095",
+      "ftp75city2_f_waf_085",
+      "ftp75city2_f_waf_090",
+      "ftp75city2_f_waf_095",
+      "wltp_f_pic_085",
+      "wltp_f_pic_090",
+      "wltp_f_pic_095",
+      "wltp_f_pim_085",
+      "wltp_f_pim_090",
+      "wltp_f_pim_095",
+      "wltp_f_waf_085",
+      "wltp_f_waf_090",
+      "wltp_f_waf_095",
+      "wltp_f_iml_4mm",
+      "wltp_f_pic_115"
+    ],
+    "valid": [
+      "wltp_NF_2",
+      "ftp75city2_f_pic_105",
+      "ftp75city2_f_pic_110",
+      "ftp75city2_f_pim_105",
+      "ftp75city2_f_waf_105",
+      "ftp75city2_f_waf_110",
+      "wltp_f_pic_105",
+      "wltp_f_pim_105",
+      "wltp_f_pim_110",
+      "wltp_f_waf_105"
+    ],
+    "test": [
+      "ftp75city2_NF",
+      "ftp75city2_f_pic_115",
+      "ftp75city2_f_pim_110",
+      "ftp75city2_f_pim_115",
+      "ftp75city2_f_waf_115",
+      "wltp_f_pic_110",
+      "wltp_f_pim_115",
+      "wltp_f_waf_110",
+      "wltp_f_waf_115",
+      "wltp_f_iml_6mm"
+    ]
+  },
+  "train_samples": 40700,
+  "test_samples": 26797,
+  "test_class_counts": {
+    "normal": 3941,
+    "pic": 4884,
+    "pim": 6380,
+    "waf": 8226,
+    "iml": 3366
+  },
+  "model_accuracy": 0.43762361458372206,
+  "model_macro_f1": 0.4633299240775656,
+  "majority_baseline_macro_f1": 0.051285054330145095,
+  "classification_report": {
+    "normal": {
+      "precision": 0.27861138240255706,
+      "recall": 0.796244607967521,
+      "f1-score": 0.4127861089187056,
+      "support": 3941.0
+    },
+    "pic": {
+      "precision": 0.18012422360248448,
+      "recall": 0.095004095004095,
+      "f1-score": 0.12439678284182305,
+      "support": 4884.0
+    },
+    "pim": {
+      "precision": 0.3615616477680494,
+      "recall": 0.39482758620689656,
+      "f1-score": 0.3774631003221698,
+      "support": 6380.0
+    },
+    "waf": {
+      "precision": 0.8864180636332535,
+      "recall": 0.3149769025042548,
+      "f1-score": 0.4647950488833079,
+      "support": 8226.0
+    },
+    "iml": {
+      "precision": 0.9827249022164276,
+      "recall": 0.8957219251336899,
+      "f1-score": 0.9372085794218216,
+      "support": 3366.0
+    },
+    "accuracy": 0.43762361458372206,
+    "macro avg": {
+      "precision": 0.5378880439245544,
+      "recall": 0.49935502336329146,
+      "f1-score": 0.4633299240775656,
+      "support": 26797.0
+    },
+    "weighted avg": {
+      "precision": 0.5554362238754639,
+      "recall": 0.43762361458372206,
+      "f1-score": 0.4336532698866093,
+      "support": 26797.0
+    }
+  },
+  "confusion_matrix_order_normal_pic_pim_waf_iml": [
+    [
+      3138,
+      90,
+      335,
+      325,
+      53
+    ],
+    [
+      809,
+      464,
+      3610,
+      1,
+      0
+    ],
+    [
+      2494,
+      1361,
+      2519,
+      6,
+      0
+    ],
+    [
+      4471,
+      661,
+      503,
+      2591,
+      0
+    ],
+    [
+      351,
+      0,
+      0,
+      0,
+      3015
+    ]
+  ],
+  "limitations": [
+    "Only 1 IML recording train and 1 test; no IML validation.",
+    "File-level split does not remove repeated scripted-cycle confounding.",
+    "Only bench-injected known faults; generalization to real petrol passenger car NOT proven."
+  ]
+}

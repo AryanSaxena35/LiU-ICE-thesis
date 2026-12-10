@@ -1,0 +1,21 @@
+{
+  "canonical_repo_FINAL.zip": {
+    "archive_sha256": "9763752485251fc930e9787492a1d13ee29f1cf04334f2ba68bc415ccb3483d4",
+    "archive_file_count": 13,
+    "historical_model_files": [],
+    "note": "Historical code audit; historical metrics/checkpoints not used in current model training"
+  },
+  "canonical_repo_v3.zip": {
+    "archive_sha256": "0e3343827b0bca024302f179391fbd58bd77d7f0e99c121c2ef6f7d7f245cf76",
+    "archive_file_count": 19,
+    "historical_model_files": [
+      "canonical_repo/models/toyota_iforest.pkl",
+      "canonical_repo/models/liu_gru.pth",
+      "canonical_repo/models/liu_cnn.pth",
+      "canonical_repo/models/liu_rf.pkl",
+      "canonical_repo/models/liu_iforest.pkl",
+      "canonical_repo/models/liu_scaler.pkl"
+    ],
+    "note": "Historical code audit; historical metrics/checkpoints not used in current model training"
+  }
+}

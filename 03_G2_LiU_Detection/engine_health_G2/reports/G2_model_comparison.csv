@@ -1,0 +1,5 @@
+model,lono_nominal_event_count,lono_nominal_hours,lono_heldout_nominal_alarms_per_hour,lono_heldout_nominal_alarms_per_hour_95pct_poisson_CI,lono_nominal_fold_rates_per_hour,lono_detection_rate_60s_per_fold,lono_mean_detection_rate_60s_exploratory,cross_cycle_detection_rate_60s,cross_cycle_nominal_alarm_rate_per_hour
+time_only,1,1.2454939024033476,0.8028943361909406,"[0.020327524635356118, 4.473440921860528]","[0.0, 0.0, 1.9898424451527899]","[0.0, 0.0, 0.0]",0.0,0.0,0.0
+isolation_forest,3,1.2454939024033476,2.408683008572822,"[0.4967283434321039, 7.039193891535474]","[0.0, 0.0, 5.96952733545837]","[0.0, 0.0, 0.0]",0.0,0.0,0.0
+random_forest,0,1.2454939024033476,0.0,"[0.0, 2.9617804205992075]","[0.0, 0.0, 0.0]","[0.15384615384615385, 0.15384615384615385, 0.15384615384615385]",0.15384615384615385,0.2777777777777778,0.0
+maf_rpm_map_residual,1,1.2454939024033476,0.8028943361909406,"[0.020327524635356118, 4.473440921860528]","[0.0, 1.9961805781157327, 0.0]","[0.0, 0.0, 0.0]",0.0,0.0,0.0

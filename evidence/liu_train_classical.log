@@ -1,0 +1,19 @@
+DATA_READ_START
+SPLIT train recordings 21 samples 591249 fault prevalence 0.85307
+SPLIT valid recordings 10 samples 268178 fault prevalence 0.78214
+SPLIT test recordings 10 samples 267909 fault prevalence 0.85308
+SUPERVISED_TRAIN_SAMPLES 61500 {np.uint8(0): np.int64(31500), np.uint8(1): np.int64(30000)}
+DATA_READ_COMPLETE 1.96 sec
+FIT_IFOREST_START
+FIT_IFOREST_DONE 2.16 sec
+FIT_RF_START
+FIT_RF_DONE 7.2 sec
+SCORE_IFOREST_START
+SCORE_RF_START
+EVALUATE_START
+METRIC always_normal macroF1 0.1281 bal_acc 0.5 faultF1 0.0 normal_recall 1.0
+METRIC always_fault macroF1 0.4604 bal_acc 0.5 faultF1 0.9207 normal_recall 0.0
+METRIC time_only macroF1 0.8633 bal_acc 0.8092 faultF1 0.9672 normal_recall 0.6209
+METRIC isolation_forest macroF1 0.5306 bal_acc 0.6295 faultF1 0.7296 normal_recall 0.6501
+METRIC random_forest macroF1 0.3548 bal_acc 0.5948 faultF1 0.411 normal_recall 0.9278
+EXECUTION_COMPLETED 16.36 sec

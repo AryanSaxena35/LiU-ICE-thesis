@@ -1,0 +1,117 @@
+{
+  "package": "G2 LiU-only research protocol",
+  "model_release": "G2v1",
+  "raw_data_not_included": true,
+  "files": [
+    {
+      "path": "G2_STATUS.md",
+      "size": 1692,
+      "sha256": "99fb379e48edced5220a330c2840ca8af77d7bba895232ca1f9691a8d481fbda"
+    },
+    {
+      "path": "README.md",
+      "size": 1957,
+      "sha256": "154efd6fe057689ea8969b39c1ea0a0e4951defc241e811de26ba0f5a9e13e0c"
+    },
+    {
+      "path": "artifacts/logs/G2_experiment.log",
+      "size": 2088,
+      "sha256": "fb912e4a464d33e255b8077cdecef4b2f938037e004d460dd03be0189ce2d566"
+    },
+    {
+      "path": "artifacts/logs/G2_tests_before_run.log",
+      "size": 804,
+      "sha256": "098324c0699f7c6ab1f22d0fcf2fbfba32a672cd22e28ccf5b81bf3358a7c067"
+    },
+    {
+      "path": "artifacts/logs/G2_tests_final.log",
+      "size": 1003,
+      "sha256": "3414a154da936aa93060bc4681d2568c3c646f5d64b01dccb03dc4eedd8fa65f"
+    },
+    {
+      "path": "artifacts/models/CYCLE_WLTP_to_FTP75_G2_models.joblib",
+      "size": 1085050,
+      "sha256": "70c25bd3d7ba688e3658cdd2a7da287bac7fb278083e7b14f32a279a44b96a9a"
+    },
+    {
+      "path": "artifacts/models/LONO_1_ftp75city2_NF_G2_models.joblib",
+      "size": 1092653,
+      "sha256": "26cd21d441cb44eb553e0517687b0375c3b369223fb3a843c75df4ea90acdac0"
+    },
+    {
+      "path": "artifacts/models/LONO_2_wltp_NF_G2_models.joblib",
+      "size": 1001463,
+      "sha256": "f41023720b6137eca61a271f1dfdbcf49857d4025b9060bec5ad8513ee3f2ed4"
+    },
+    {
+      "path": "artifacts/models/LONO_3_wltp_NF_2_G2_models.joblib",
+      "size": 1001463,
+      "sha256": "f41023720b6137eca61a271f1dfdbcf49857d4025b9060bec5ad8513ee3f2ed4"
+    },
+    {
+      "path": "reports/G2_PROTOCOL_AND_RESULTS.md",
+      "size": 14668,
+      "sha256": "549b77ca98293845525d374fe35109f027ac1bd6eb11c76632b6471e48a6224a"
+    },
+    {
+      "path": "reports/G2_exact_recording_splits.json",
+      "size": 10307,
+      "sha256": "75556393caa9de189ccb5c0ab33e4becd07b963932779a770a968ced32ec292b"
+    },
+    {
+      "path": "reports/G2_executed_metrics.json",
+      "size": 311519,
+      "sha256": "52431fe9e75e48a7e28babee975676243a8ad508e1ac6beb84e871bd30ee9565"
+    },
+    {
+      "path": "reports/G2_model_comparison.csv",
+      "size": 1002,
+      "sha256": "212e197abefa81029ce13036c0f3e965939bb5985e14cfb9acfad3b3daefccf9"
+    },
+    {
+      "path": "reports/G2_per_recording_metrics.csv",
+      "size": 33203,
+      "sha256": "c0e7694b7825f188429ed6a19cb2150bd5b223262fed2d6fba71a025705e107f"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 80,
+      "sha256": "b5e07d065c77f81eecce83edc4322f201ed3786767909c35c16f60e1c29dd982"
+    },
+    {
+      "path": "scripts/build_g2_report.py",
+      "size": 9743,
+      "sha256": "ee05edca348c93c416c0a2f05e732ff0c543334b69ce2a47478d0b6e8dad5d50"
+    },
+    {
+      "path": "scripts/run_g2.py",
+      "size": 10521,
+      "sha256": "cc6406323e2bd7c327e9e0017eab2d5eaeb6faf1913ca84117a5fbacaa123406"
+    },
+    {
+      "path": "src/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/liu.py",
+      "size": 6185,
+      "sha256": "aa4cab8fbfe6d8ef58ea95fba747683a8c488aa28fb52d25ef964a0e4fec73a1"
+    },
+    {
+      "path": "src/models.py",
+      "size": 2967,
+      "sha256": "8760e770c8c07443e210b80d42db10b88d147fe848caba6353f9f63bf60b65ec"
+    },
+    {
+      "path": "src/protocol.py",
+      "size": 7917,
+      "sha256": "cb2886de3682788790160ae494b97f42dd4841786715a7f408eac0ed211bce29"
+    },
+    {
+      "path": "tests/test_g2.py",
+      "size": 5074,
+      "sha256": "c7c973de444353913951cf311c722f5dced946b0ff0d5fe85f78ce399bf21143"
+    }
+  ]
+}

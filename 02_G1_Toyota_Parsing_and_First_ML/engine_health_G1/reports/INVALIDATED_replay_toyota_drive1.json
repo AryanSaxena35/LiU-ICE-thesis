@@ -1,0 +1,17 @@
+{
+  "dataset": "toyota",
+  "source_scope": "Toyota carOBD real-car unlabeled",
+  "task": "unlabeled_anomaly_monitor",
+  "samples": 2709,
+  "flagged_samples": 0,
+  "flagged_fraction": 0.0,
+  "distinct_alarm_events": 0,
+  "event_start_indices": [],
+  "threshold": 0.17120275569621632,
+  "sample_rate_status": "not established by this inference interface",
+  "limitations": [
+    "An alert is NOT a confirmed mechanical failure.",
+    "No sensor schema is transferred across different source domains.",
+    "Hardware/vehicle deployment is NOT validated."
+  ]
+}

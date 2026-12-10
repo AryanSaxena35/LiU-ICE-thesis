@@ -1,0 +1,20 @@
+LOAD original archive /mnt/data/trainingdata.zip
+LOADED 41 original files; 38 fault recordings; 6 strict magnitude folds
+[1/6] LOMO_085 train=25, val=6, test=7
+fold complete in 2.9s; RF10 acc=0.714, RF+R acc=0.714, CNN acc=0.286
+[2/6] LOMO_090 train=25, val=6, test=7
+fold complete in 2.2s; RF10 acc=0.857, RF+R acc=0.857, CNN acc=0.571
+[3/6] LOMO_095 train=25, val=6, test=7
+fold complete in 2.1s; RF10 acc=0.857, RF+R acc=0.857, CNN acc=0.571
+[4/6] LOMO_105 train=25, val=6, test=7
+fold complete in 2.2s; RF10 acc=0.571, RF+R acc=0.571, CNN acc=0.714
+[5/6] LOMO_110 train=25, val=6, test=7
+fold complete in 2.3s; RF10 acc=0.714, RF+R acc=0.571, CNN acc=0.429
+[6/6] LOMO_115 train=25, val=6, test=7
+fold complete in 2.2s; RF10 acc=1.000, RF+R acc=1.000, CNN acc=0.714
+LOFO unknown-family experiments
+LOFO pic unknown rejected 3/12, threshold 0.726
+LOFO pim unknown rejected 3/12, threshold 0.627
+LOFO waf unknown rejected 0/12, threshold 0.509
+LOFO iml unknown rejected 0/2, threshold 0.481
+COMPLETED 20.341978073120117 sec

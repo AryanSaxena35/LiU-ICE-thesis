@@ -1,0 +1,302 @@
+{
+  "isolation_not_final_experiment": true,
+  "source_data": "/mnt/data/carOBD-master.zip",
+  "status": "isolated corrected parser diagnostic, not final validated study",
+  "dataset_files": 129,
+  "rows_total": 304299,
+  "any_nonfinite_file_count": 2,
+  "recordings_rpm_max_below_200": 0,
+  "median_voltage": 13.75,
+  "test_sample_count": 61421,
+  "test_flagged_count": 3540,
+  "test_flagged_fraction": 0.057635010826915876,
+  "by_regime": {
+    "idle": {
+      "rows": 14159,
+      "flags": 439,
+      "files": 9,
+      "flagged_fraction": 0.031005014478423618
+    },
+    "drive": {
+      "rows": 8450,
+      "flags": 304,
+      "files": 3,
+      "flagged_fraction": 0.035976331360946745
+    },
+    "live": {
+      "rows": 21370,
+      "flags": 1499,
+      "files": 8,
+      "flagged_fraction": 0.07014506317267197
+    },
+    "long": {
+      "rows": 9076,
+      "flags": 1067,
+      "files": 2,
+      "flagged_fraction": 0.11756280299691495
+    },
+    "ufpe": {
+      "rows": 8366,
+      "flags": 231,
+      "files": 4,
+      "flagged_fraction": 0.027611761893377957
+    }
+  },
+  "top_flagged_test_sessions": [
+    {
+      "recording": "live13",
+      "regime": "live",
+      "rows": 2418,
+      "flags": 411,
+      "fraction": 0.16997518610421836
+    },
+    {
+      "recording": "long10",
+      "regime": "long",
+      "rows": 5035,
+      "flags": 835,
+      "fraction": 0.16583912611717974
+    },
+    {
+      "recording": "idle22",
+      "regime": "idle",
+      "rows": 1864,
+      "flags": 276,
+      "fraction": 0.148068669527897
+    },
+    {
+      "recording": "live21",
+      "regime": "live",
+      "rows": 3057,
+      "flags": 289,
+      "fraction": 0.09453712790317305
+    },
+    {
+      "recording": "live28",
+      "regime": "live",
+      "rows": 1855,
+      "flags": 154,
+      "fraction": 0.0830188679245283
+    },
+    {
+      "recording": "drive9",
+      "regime": "drive",
+      "rows": 3328,
+      "flags": 214,
+      "fraction": 0.06430288461538461
+    },
+    {
+      "recording": "long3",
+      "regime": "long",
+      "rows": 4041,
+      "flags": 232,
+      "fraction": 0.05741153179905964
+    },
+    {
+      "recording": "live7",
+      "regime": "live",
+      "rows": 2453,
+      "flags": 138,
+      "fraction": 0.05625764370158989
+    },
+    {
+      "recording": "live1",
+      "regime": "live",
+      "rows": 3853,
+      "flags": 204,
+      "fraction": 0.05294575655333506
+    },
+    {
+      "recording": "live5",
+      "regime": "live",
+      "rows": 2384,
+      "flags": 126,
+      "fraction": 0.05285234899328859
+    }
+  ],
+  "test_sessions": [
+    {
+      "recording": "idle6",
+      "regime": "idle",
+      "rows": 1070,
+      "flags": 4,
+      "fraction": 0.003738317757009346
+    },
+    {
+      "recording": "idle33",
+      "regime": "idle",
+      "rows": 1126,
+      "flags": 50,
+      "fraction": 0.04440497335701599
+    },
+    {
+      "recording": "idle35",
+      "regime": "idle",
+      "rows": 1359,
+      "flags": 5,
+      "fraction": 0.003679175864606328
+    },
+    {
+      "recording": "idle22",
+      "regime": "idle",
+      "rows": 1864,
+      "flags": 276,
+      "fraction": 0.148068669527897
+    },
+    {
+      "recording": "idle24",
+      "regime": "idle",
+      "rows": 1772,
+      "flags": 13,
+      "fraction": 0.007336343115124154
+    },
+    {
+      "recording": "idle18",
+      "regime": "idle",
+      "rows": 2115,
+      "flags": 27,
+      "fraction": 0.01276595744680851
+    },
+    {
+      "recording": "idle43",
+      "regime": "idle",
+      "rows": 2204,
+      "flags": 22,
+      "fraction": 0.009981851179673321
+    },
+    {
+      "recording": "idle38",
+      "regime": "idle",
+      "rows": 1289,
+      "flags": 6,
+      "fraction": 0.004654771140418929
+    },
+    {
+      "recording": "idle31",
+      "regime": "idle",
+      "rows": 1360,
+      "flags": 36,
+      "fraction": 0.026470588235294117
+    },
+    {
+      "recording": "drive9",
+      "regime": "drive",
+      "rows": 3328,
+      "flags": 214,
+      "fraction": 0.06430288461538461
+    },
+    {
+      "recording": "drive8",
+      "regime": "drive",
+      "rows": 2798,
+      "flags": 73,
+      "fraction": 0.026090064331665476
+    },
+    {
+      "recording": "drive2",
+      "regime": "drive",
+      "rows": 2324,
+      "flags": 17,
+      "fraction": 0.007314974182444062
+    },
+    {
+      "recording": "live21",
+      "regime": "live",
+      "rows": 3057,
+      "flags": 289,
+      "fraction": 0.09453712790317305
+    },
+    {
+      "recording": "live28",
+      "regime": "live",
+      "rows": 1855,
+      "flags": 154,
+      "fraction": 0.0830188679245283
+    },
+    {
+      "recording": "live18",
+      "regime": "live",
+      "rows": 3084,
+      "flags": 117,
+      "fraction": 0.037937743190661476
+    },
+    {
+      "recording": "live1",
+      "regime": "live",
+      "rows": 3853,
+      "flags": 204,
+      "fraction": 0.05294575655333506
+    },
+    {
+      "recording": "live5",
+      "regime": "live",
+      "rows": 2384,
+      "flags": 126,
+      "fraction": 0.05285234899328859
+    },
+    {
+      "recording": "live13",
+      "regime": "live",
+      "rows": 2418,
+      "flags": 411,
+      "fraction": 0.16997518610421836
+    },
+    {
+      "recording": "live36",
+      "regime": "live",
+      "rows": 2266,
+      "flags": 60,
+      "fraction": 0.0264783759929391
+    },
+    {
+      "recording": "live7",
+      "regime": "live",
+      "rows": 2453,
+      "flags": 138,
+      "fraction": 0.05625764370158989
+    },
+    {
+      "recording": "long3",
+      "regime": "long",
+      "rows": 4041,
+      "flags": 232,
+      "fraction": 0.05741153179905964
+    },
+    {
+      "recording": "long10",
+      "regime": "long",
+      "rows": 5035,
+      "flags": 835,
+      "fraction": 0.16583912611717974
+    },
+    {
+      "recording": "ufpe1",
+      "regime": "ufpe",
+      "rows": 1651,
+      "flags": 55,
+      "fraction": 0.03331314354936402
+    },
+    {
+      "recording": "ufpe12",
+      "regime": "ufpe",
+      "rows": 3075,
+      "flags": 52,
+      "fraction": 0.016910569105691057
+    },
+    {
+      "recording": "ufpe17",
+      "regime": "ufpe",
+      "rows": 949,
+      "flags": 15,
+      "fraction": 0.015806111696522657
+    },
+    {
+      "recording": "ufpe10",
+      "regime": "ufpe",
+      "rows": 2691,
+      "flags": 109,
+      "fraction": 0.04050538833147529
+    }
+  ],
+  "runtime_seconds": 2.5107173919677734
+}

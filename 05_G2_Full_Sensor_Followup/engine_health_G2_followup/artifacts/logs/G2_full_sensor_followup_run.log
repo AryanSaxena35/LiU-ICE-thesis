@@ -1,0 +1,26 @@
+START 41 recordings 10 sensors total_rows 1127336
+FOLD LONO_1_ftp75city2_NF
+  MODEL time_only detect 0 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL random_forest detect 1 / 13 heldout_healthy_rate 1.464 calibration 0 events
+  MODEL maf_residual_all_sensors detect 3 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL pim_residual_all_sensors detect 2 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL maf_pim_combined_residual detect 2 / 13 heldout_healthy_rate 0.0 calibration 0 events
+FOLD LONO_2_wltp_NF
+  MODEL time_only detect 0 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL random_forest detect 0 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL maf_residual_all_sensors detect 3 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL pim_residual_all_sensors detect 1 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL maf_pim_combined_residual detect 3 / 13 heldout_healthy_rate 0.0 calibration 0 events
+FOLD LONO_3_wltp_NF_2
+  MODEL time_only detect 3 / 13 heldout_healthy_rate 1.06 calibration 0 events
+  MODEL random_forest detect 0 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL maf_residual_all_sensors detect 8 / 13 heldout_healthy_rate 1.06 calibration 0 events
+  MODEL pim_residual_all_sensors detect 2 / 13 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL maf_pim_combined_residual detect 4 / 13 heldout_healthy_rate 1.06 calibration 0 events
+FOLD CYCLE_WLTP_to_FTP75
+  MODEL time_only detect 0 / 18 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL random_forest detect 8 / 18 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL maf_residual_all_sensors detect 3 / 18 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL pim_residual_all_sensors detect 0 / 18 heldout_healthy_rate 0.0 calibration 0 events
+  MODEL maf_pim_combined_residual detect 2 / 18 heldout_healthy_rate 0.0 calibration 0 events
+COMPLETE 6.318 seconds

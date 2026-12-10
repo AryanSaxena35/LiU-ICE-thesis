@@ -1,0 +1,23 @@
+G2B_RAW_SHA256 c35b3696a2e56709e4497c7af130b4daf3ca5b15b3ff08d85fe7379a3fb95f52
+G2B_ONSETS 41 38 SAMPLES 1127336
+FOLD_START LONO_1_ftp75city2_NF train_healthy_sources 20 cal_healthy_sources 7 fault_test 13
+FOLD_RESULT LONO_1_ftp75city2_NF time_only detected 0 / 13 all_healthy_rate 0.0 CI [0.0, 5.401] median_delay None cal_hours 0.709 cal_events 0
+FOLD_RESULT LONO_1_ftp75city2_NF isolation_forest detected 0 / 13 all_healthy_rate 0.0 CI [0.0, 5.401] median_delay None cal_hours 0.709 cal_events 0
+FOLD_RESULT LONO_1_ftp75city2_NF random_forest detected 1 / 13 all_healthy_rate 1.464 CI [0.037, 8.158] median_delay 530.988476289833 cal_hours 0.709 cal_events 0
+FOLD_RESULT LONO_1_ftp75city2_NF maf_rpm_map_throttle_residual detected 3 / 13 all_healthy_rate 0.0 CI [0.0, 5.401] median_delay 837.5034388965261 cal_hours 0.709 cal_events 0
+FOLD_START LONO_2_wltp_NF train_healthy_sources 20 cal_healthy_sources 7 fault_test 13
+FOLD_RESULT LONO_2_wltp_NF time_only detected 0 / 13 all_healthy_rate 0.0 CI [0.0, 3.916] median_delay None cal_hours 0.709 cal_events 0
+FOLD_RESULT LONO_2_wltp_NF isolation_forest detected 0 / 13 all_healthy_rate 0.0 CI [0.0, 3.916] median_delay None cal_hours 0.709 cal_events 0
+FOLD_RESULT LONO_2_wltp_NF random_forest detected 0 / 13 all_healthy_rate 0.0 CI [0.0, 3.916] median_delay None cal_hours 0.709 cal_events 0
+FOLD_RESULT LONO_2_wltp_NF maf_rpm_map_throttle_residual detected 4 / 13 all_healthy_rate 0.0 CI [0.0, 3.916] median_delay 737.3984794097576 cal_hours 0.709 cal_events 0
+FOLD_START LONO_3_wltp_NF_2 train_healthy_sources 20 cal_healthy_sources 7 fault_test 13
+FOLD_RESULT LONO_3_wltp_NF_2 time_only detected 3 / 13 all_healthy_rate 1.06 CI [0.027, 5.905] median_delay 1680.93814731712 cal_hours 0.707 cal_events 0
+FOLD_RESULT LONO_3_wltp_NF_2 isolation_forest detected 4 / 13 all_healthy_rate 9.538 CI [4.362, 18.107] median_delay 716.730973436573 cal_hours 0.707 cal_events 0
+FOLD_RESULT LONO_3_wltp_NF_2 random_forest detected 0 / 13 all_healthy_rate 0.0 CI [0.0, 3.91] median_delay None cal_hours 0.707 cal_events 0
+FOLD_RESULT LONO_3_wltp_NF_2 maf_rpm_map_throttle_residual detected 4 / 13 all_healthy_rate 0.0 CI [0.0, 3.91] median_delay 737.3984794097576 cal_hours 0.707 cal_events 0
+FOLD_START CYCLE_WLTP_to_FTP75 train_healthy_sources 11 cal_healthy_sources 4 fault_test 18
+FOLD_RESULT CYCLE_WLTP_to_FTP75 time_only detected 0 / 18 all_healthy_rate 0.0 CI [0.0, 4.271] median_delay None cal_hours 0.604 cal_events 0
+FOLD_RESULT CYCLE_WLTP_to_FTP75 isolation_forest detected 0 / 18 all_healthy_rate 0.0 CI [0.0, 4.271] median_delay None cal_hours 0.604 cal_events 0
+FOLD_RESULT CYCLE_WLTP_to_FTP75 random_forest detected 8 / 18 all_healthy_rate 0.0 CI [0.0, 4.271] median_delay 241.27029415244152 cal_hours 0.604 cal_events 0
+FOLD_RESULT CYCLE_WLTP_to_FTP75 maf_rpm_map_throttle_residual detected 0 / 18 all_healthy_rate 0.0 CI [0.0, 4.271] median_delay None cal_hours 0.604 cal_events 0
+G2B_EXECUTED 16.331 seconds

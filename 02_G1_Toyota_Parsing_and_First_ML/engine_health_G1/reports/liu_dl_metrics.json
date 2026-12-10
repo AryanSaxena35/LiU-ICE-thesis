@@ -1,0 +1,394 @@
+{
+  "execution_status": "EXECUTED",
+  "date_utc": "2026-11-20T04:27:42.802615+00:00",
+  "window_observations": 20,
+  "approx_window_seconds": 0.95,
+  "source_observation_rate_hz": 20,
+  "score_stride_observations": 5,
+  "score_rate_hz": 4.0,
+  "threshold_selection": "maximum validation balanced accuracy, no test tuning",
+  "training_sample_limit_per_class_session": 800,
+  "epochs": 3,
+  "note": "Compare all models using the same sampled 4Hz prediction endpoints; raw window remains 20Hz; event alarm persistence set to 2 output samples.",
+  "history": {
+    "cnn": [
+      {
+        "epoch": 1,
+        "train_loss": 0.4823123049743115
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.3929946515439053
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.36304374688875723
+      }
+    ],
+    "gru": [
+      {
+        "epoch": 1,
+        "train_loss": 0.49025865439820077
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.40033875673625907
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3608370797092643
+      }
+    ]
+  },
+  "dl_models": {
+    "cnn": {
+      "test": {
+        "samples": 53548,
+        "fault_prevalence": 0.8536266527227908,
+        "tn": 2299,
+        "fp": 5539,
+        "fn": 9016,
+        "tp": 36694,
+        "normal_precision": 0.20318161732213874,
+        "normal_recall": 0.2933146210768053,
+        "normal_f1": 0.24006683026157782,
+        "fault_precision": 0.8688466365164682,
+        "fault_recall": 0.8027565084226647,
+        "fault_f1": 0.8344950706707754,
+        "macro_f1": 0.5372809504661766,
+        "balanced_accuracy": 0.548035564749735,
+        "average_precision": 0.9306856952774754,
+        "roc_auc": 0.6758096057949678
+      },
+      "validation_threshold": 0.1718437373638153,
+      "validation_balanced_accuracy": 0.5182887761043106,
+      "test_events": [
+        {
+          "session": "ftp75city2_NF",
+          "fault_type": "nominal",
+          "nominal_alarm_events": 74,
+          "nominal_hours": 0.2416793392404351,
+          "nominal_alarm_events_per_hour": 306.19084044408515,
+          "detected_within_60s": null,
+          "latency_seconds": null
+        },
+        {
+          "session": "ftp75city2_f_pic_115",
+          "fault_type": "pic",
+          "onset_seconds": 123.9,
+          "pre_fault_alarm_events": 4,
+          "pre_fault_hours": 0.03415276934624025,
+          "pre_fault_alarm_events_per_hour": 117.12080971964708,
+          "detected_within_60s": false,
+          "latency_seconds": null,
+          "alarm_active_at_onset": true
+        },
+        {
+          "session": "ftp75city2_f_pim_110",
+          "fault_type": "pim",
+          "onset_seconds": 123.0,
+          "pre_fault_alarm_events": 13,
+          "pre_fault_hours": 0.03390272672780712,
+          "pre_fault_alarm_events_per_hour": 383.4499833707287,
+          "detected_within_60s": true,
+          "latency_seconds": 5.706694839263008,
+          "alarm_active_at_onset": true
+        },
+        {
+          "session": "ftp75city2_f_pim_115",
+          "fault_type": "pim",
+          "onset_seconds": 122.75,
+          "pre_fault_alarm_events": 5,
+          "pre_fault_hours": 0.03383329338105303,
+          "pre_fault_alarm_events_per_hour": 147.78342574240935,
+          "detected_within_60s": true,
+          "latency_seconds": 29.70832953884701,
+          "alarm_active_at_onset": true
+        },
+        {
+          "session": "ftp75city2_f_waf_115",
+          "fault_type": "waf",
+          "onset_seconds": 122.7,
+          "pre_fault_alarm_events": 1,
+          "pre_fault_hours": 0.03381946907746351,
+          "pre_fault_alarm_events_per_hour": 29.568766964067336,
+          "detected_within_60s": false,
+          "latency_seconds": null,
+          "alarm_active_at_onset": true
+        },
+        {
+          "session": "wltp_f_pic_110",
+          "fault_type": "pic",
+          "onset_seconds": 122.75,
+          "pre_fault_alarm_events": 14,
+          "pre_fault_hours": 0.03383335853069092,
+          "pre_fault_alarm_events_per_hour": 413.7927952763045,
+          "detected_within_60s": true,
+          "latency_seconds": 0.4551865645940012,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_pim_115",
+          "fault_type": "pim",
+          "onset_seconds": 122.2,
+          "pre_fault_alarm_events": 18,
+          "pre_fault_hours": 0.033680547826035766,
+          "pre_fault_alarm_events_per_hour": 534.4331123404597,
+          "detected_within_60s": true,
+          "latency_seconds": 7.007287769245991,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_waf_110",
+          "fault_type": "waf",
+          "onset_seconds": 121.11,
+          "pre_fault_alarm_events": 10,
+          "pre_fault_hours": 0.03337773950834651,
+          "pre_fault_alarm_events_per_hour": 299.60087613181173,
+          "detected_within_60s": true,
+          "latency_seconds": 17.847791782225002,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_waf_115",
+          "fault_type": "waf",
+          "onset_seconds": 120.81,
+          "pre_fault_alarm_events": 14,
+          "pre_fault_hours": 0.03329444564484663,
+          "pre_fault_alarm_events_per_hour": 420.4905571739694,
+          "detected_within_60s": true,
+          "latency_seconds": 9.396854849326985,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_iml_6mm",
+          "fault_type": "iml",
+          "onset_seconds": 117.55,
+          "pre_fault_alarm_events": 15,
+          "pre_fault_hours": 0.03238885587160611,
+          "pre_fault_alarm_events_per_hour": 463.12225598403563,
+          "detected_within_60s": true,
+          "latency_seconds": 20.657684892240994,
+          "alarm_active_at_onset": false
+        }
+      ],
+      "parameter_count": 1297
+    },
+    "gru": {
+      "test": {
+        "samples": 53548,
+        "fault_prevalence": 0.8536266527227908,
+        "tn": 3394,
+        "fp": 4444,
+        "fn": 15551,
+        "tp": 30159,
+        "normal_precision": 0.17915017154922144,
+        "normal_recall": 0.4330186272008165,
+        "normal_f1": 0.2534443490273681,
+        "fault_precision": 0.8715718290321648,
+        "fault_recall": 0.6597899803106542,
+        "fault_f1": 0.7510365694221359,
+        "macro_f1": 0.502240459224752,
+        "balanced_accuracy": 0.5464043037557353,
+        "average_precision": 0.9126105646912548,
+        "roc_auc": 0.6358173769209338
+      },
+      "validation_threshold": 0.19011601805686945,
+      "validation_balanced_accuracy": 0.525582351697254,
+      "test_events": [
+        {
+          "session": "ftp75city2_NF",
+          "fault_type": "nominal",
+          "nominal_alarm_events": 72,
+          "nominal_hours": 0.2416793392404351,
+          "nominal_alarm_events_per_hour": 297.91541232397475,
+          "detected_within_60s": null,
+          "latency_seconds": null
+        },
+        {
+          "session": "ftp75city2_f_pic_115",
+          "fault_type": "pic",
+          "onset_seconds": 123.9,
+          "pre_fault_alarm_events": 1,
+          "pre_fault_hours": 0.03415276934624025,
+          "pre_fault_alarm_events_per_hour": 29.28020242991177,
+          "detected_within_60s": false,
+          "latency_seconds": null,
+          "alarm_active_at_onset": true
+        },
+        {
+          "session": "ftp75city2_f_pim_110",
+          "fault_type": "pim",
+          "onset_seconds": 123.0,
+          "pre_fault_alarm_events": 12,
+          "pre_fault_hours": 0.03390272672780712,
+          "pre_fault_alarm_events_per_hour": 353.95383080374955,
+          "detected_within_60s": true,
+          "latency_seconds": 20.957413329269002,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "ftp75city2_f_pim_115",
+          "fault_type": "pim",
+          "onset_seconds": 122.75,
+          "pre_fault_alarm_events": 6,
+          "pre_fault_hours": 0.03383329338105303,
+          "pre_fault_alarm_events_per_hour": 177.34011089089122,
+          "detected_within_60s": false,
+          "latency_seconds": null,
+          "alarm_active_at_onset": true
+        },
+        {
+          "session": "ftp75city2_f_waf_115",
+          "fault_type": "waf",
+          "onset_seconds": 122.7,
+          "pre_fault_alarm_events": 1,
+          "pre_fault_hours": 0.03381946907746351,
+          "pre_fault_alarm_events_per_hour": 29.568766964067336,
+          "detected_within_60s": false,
+          "latency_seconds": null,
+          "alarm_active_at_onset": true
+        },
+        {
+          "session": "wltp_f_pic_110",
+          "fault_type": "pic",
+          "onset_seconds": 122.75,
+          "pre_fault_alarm_events": 7,
+          "pre_fault_hours": 0.03383335853069092,
+          "pre_fault_alarm_events_per_hour": 206.89639763815225,
+          "detected_within_60s": true,
+          "latency_seconds": 0.4551865645940012,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_pim_115",
+          "fault_type": "pim",
+          "onset_seconds": 122.2,
+          "pre_fault_alarm_events": 16,
+          "pre_fault_hours": 0.033680547826035766,
+          "pre_fault_alarm_events_per_hour": 475.051655413742,
+          "detected_within_60s": true,
+          "latency_seconds": 7.757303194063994,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_waf_110",
+          "fault_type": "waf",
+          "onset_seconds": 121.11,
+          "pre_fault_alarm_events": 13,
+          "pre_fault_hours": 0.03337773950834651,
+          "pre_fault_alarm_events_per_hour": 389.4811389713552,
+          "detected_within_60s": true,
+          "latency_seconds": 17.347802861328987,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_waf_115",
+          "fault_type": "waf",
+          "onset_seconds": 120.81,
+          "pre_fault_alarm_events": 6,
+          "pre_fault_hours": 0.03329444564484663,
+          "pre_fault_alarm_events_per_hour": 180.21023878884404,
+          "detected_within_60s": true,
+          "latency_seconds": 8.646651257797004,
+          "alarm_active_at_onset": false
+        },
+        {
+          "session": "wltp_f_iml_6mm",
+          "fault_type": "iml",
+          "onset_seconds": 117.55,
+          "pre_fault_alarm_events": 6,
+          "pre_fault_hours": 0.03238885587160611,
+          "pre_fault_alarm_events_per_hour": 185.24890239361426,
+          "detected_within_60s": true,
+          "latency_seconds": 22.40798059430999,
+          "alarm_active_at_onset": false
+        }
+      ],
+      "parameter_count": 2617
+    }
+  },
+  "classical_models_same_endpoints": {
+    "always_fault": {
+      "samples": 53548,
+      "fault_prevalence": 0.8536266527227908,
+      "tn": 0,
+      "fp": 7838,
+      "fn": 0,
+      "tp": 45710,
+      "normal_precision": 0.0,
+      "normal_recall": 0.0,
+      "normal_f1": 0.0,
+      "fault_precision": 0.8536266527227908,
+      "fault_recall": 1.0,
+      "fault_f1": 0.9210340728203268,
+      "macro_f1": 0.4605170364101634,
+      "balanced_accuracy": 0.5
+    },
+    "always_normal": {
+      "samples": 53548,
+      "fault_prevalence": 0.8536266527227908,
+      "tn": 7838,
+      "fp": 0,
+      "fn": 45710,
+      "tp": 0,
+      "normal_precision": 0.14637334727720924,
+      "normal_recall": 1.0,
+      "normal_f1": 0.25536767341087546,
+      "fault_precision": 0.0,
+      "fault_recall": 0.0,
+      "fault_f1": 0.0,
+      "macro_f1": 0.12768383670543773,
+      "balanced_accuracy": 0.5
+    },
+    "time_only": {
+      "samples": 53548,
+      "fault_prevalence": 0.8536266527227908,
+      "tn": 4854,
+      "fp": 2984,
+      "fn": 116,
+      "tp": 45594,
+      "normal_precision": 0.9766599597585514,
+      "normal_recall": 0.6192906353661648,
+      "normal_f1": 0.7579637726420987,
+      "fault_precision": 0.9385730165918729,
+      "fault_recall": 0.9974622620870707,
+      "fault_f1": 0.9671220091634142,
+      "macro_f1": 0.8625428909027564,
+      "balanced_accuracy": 0.8083764487266177
+    },
+    "random_forest": {
+      "samples": 53548,
+      "fault_prevalence": 0.8536266527227908,
+      "tn": 7275,
+      "fp": 563,
+      "fn": 33757,
+      "tp": 11953,
+      "normal_precision": 0.17730064340027296,
+      "normal_recall": 0.928170451645828,
+      "normal_f1": 0.29772866789441377,
+      "fault_precision": 0.955017577500799,
+      "fault_recall": 0.2614963902865894,
+      "fault_f1": 0.4105725964345825,
+      "macro_f1": 0.35415063216449816,
+      "balanced_accuracy": 0.5948334209662087
+    },
+    "isolation_forest": {
+      "samples": 53548,
+      "fault_prevalence": 0.8536266527227908,
+      "tn": 5098,
+      "fp": 2740,
+      "fn": 17860,
+      "tp": 27850,
+      "normal_precision": 0.22205767052879172,
+      "normal_recall": 0.6504210257718805,
+      "normal_f1": 0.33108195869593454,
+      "fault_precision": 0.9104282445243543,
+      "fault_recall": 0.6092758696127762,
+      "fault_f1": 0.7300131061598951,
+      "macro_f1": 0.5305475324279149,
+      "balanced_accuracy": 0.6298484476923284
+    }
+  },
+  "runtime_seconds": 9.5
+}

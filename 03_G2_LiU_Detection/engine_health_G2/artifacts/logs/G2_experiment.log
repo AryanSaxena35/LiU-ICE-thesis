@@ -1,0 +1,23 @@
+INVENTORY_VERIFIED 41 ONSET_MATCHED 38
+FOLDS 4
+FOLD_START LONO_1_ftp75city2_NF train 20 test 14
+RESULT LONO_1_ftp75city2_NF time_only detect60 0/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+RESULT LONO_1_ftp75city2_NF isolation_forest detect60 0/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+RESULT LONO_1_ftp75city2_NF random_forest detect60 2/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 11.713
+RESULT LONO_1_ftp75city2_NF maf_rpm_map_residual detect60 0/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+FOLD_START LONO_2_wltp_NF train 20 test 14
+RESULT LONO_2_wltp_NF time_only detect60 0/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+RESULT LONO_2_wltp_NF isolation_forest detect60 0/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+RESULT LONO_2_wltp_NF random_forest detect60 2/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 4.246
+RESULT LONO_2_wltp_NF maf_rpm_map_residual detect60 0/13 nominal_test_alarms_per_h 1.996 all_healthy_alarms_per_h 1.062
+FOLD_START LONO_3_wltp_NF_2 train 20 test 14
+RESULT LONO_3_wltp_NF_2 time_only detect60 0/13 nominal_test_alarms_per_h 1.99 all_healthy_alarms_per_h 1.06
+RESULT LONO_3_wltp_NF_2 isolation_forest detect60 0/13 nominal_test_alarms_per_h 5.97 all_healthy_alarms_per_h 3.179
+RESULT LONO_3_wltp_NF_2 random_forest detect60 2/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 4.239
+RESULT LONO_3_wltp_NF_2 maf_rpm_map_residual detect60 0/13 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+FOLD_START CYCLE_WLTP_to_FTP75 train 11 test 19
+RESULT CYCLE_WLTP_to_FTP75 time_only detect60 0/18 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+RESULT CYCLE_WLTP_to_FTP75 isolation_forest detect60 0/18 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+RESULT CYCLE_WLTP_to_FTP75 random_forest detect60 5/18 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+RESULT CYCLE_WLTP_to_FTP75 maf_rpm_map_residual detect60 0/18 nominal_test_alarms_per_h 0.0 all_healthy_alarms_per_h 0.0
+G2_COMPLETE 17.67 s

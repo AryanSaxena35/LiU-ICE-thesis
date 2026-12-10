@@ -1,0 +1,239 @@
+{
+  "source_archive_sha256": "c35b3696a2e56709e4497c7af130b4daf3ca5b15b3ff08d85fe7379a3fb95f52",
+  "fault_onset_sources": [
+    "trainingdata/wltp_fault_time.txt",
+    "trainingdata/ftp75city2_fault_time.txt"
+  ],
+  "recording_disjoint_rule": "Each source recording is exclusively train, calibration or test within each fold. Train pre-onset and post-onset are SAME training file; calibration pre-onset never used in fitting; test untouched.",
+  "folds": [
+    {
+      "id": "LONO_1_ftp75city2_NF",
+      "protocol": "fault_magnitude_holdout",
+      "train_nominal": [
+        "wltp_NF"
+      ],
+      "train_faults": [
+        "ftp75city2_f_pic_085",
+        "ftp75city2_f_pic_090",
+        "ftp75city2_f_pic_095",
+        "ftp75city2_f_pim_085",
+        "ftp75city2_f_pim_090",
+        "ftp75city2_f_pim_095",
+        "ftp75city2_f_waf_085",
+        "ftp75city2_f_waf_090",
+        "ftp75city2_f_waf_095",
+        "wltp_f_iml_4mm",
+        "wltp_f_pic_085",
+        "wltp_f_pic_090",
+        "wltp_f_pic_095",
+        "wltp_f_pim_085",
+        "wltp_f_pim_090",
+        "wltp_f_pim_095",
+        "wltp_f_waf_085",
+        "wltp_f_waf_090",
+        "wltp_f_waf_095"
+      ],
+      "calibration_nominal": [
+        "wltp_NF_2"
+      ],
+      "calibration_fault_preonsets": [
+        "ftp75city2_f_pic_105",
+        "ftp75city2_f_pim_105",
+        "ftp75city2_f_waf_105",
+        "wltp_f_pic_105",
+        "wltp_f_pim_105",
+        "wltp_f_waf_105"
+      ],
+      "test_nominal": [
+        "ftp75city2_NF"
+      ],
+      "test_faults": [
+        "ftp75city2_f_pic_110",
+        "ftp75city2_f_pic_115",
+        "ftp75city2_f_pim_110",
+        "ftp75city2_f_pim_115",
+        "ftp75city2_f_waf_110",
+        "ftp75city2_f_waf_115",
+        "wltp_f_iml_6mm",
+        "wltp_f_pic_110",
+        "wltp_f_pic_115",
+        "wltp_f_pim_110",
+        "wltp_f_pim_115",
+        "wltp_f_waf_110",
+        "wltp_f_waf_115"
+      ],
+      "calibration_fault_postonsets": "EXCLUDED",
+      "split_note": "Each source recording contributes to EXACTLY one partition; calibration fault files contribute only pre-onset signals."
+    },
+    {
+      "id": "LONO_2_wltp_NF",
+      "protocol": "fault_magnitude_holdout",
+      "train_nominal": [
+        "ftp75city2_NF"
+      ],
+      "train_faults": [
+        "ftp75city2_f_pic_085",
+        "ftp75city2_f_pic_090",
+        "ftp75city2_f_pic_095",
+        "ftp75city2_f_pim_085",
+        "ftp75city2_f_pim_090",
+        "ftp75city2_f_pim_095",
+        "ftp75city2_f_waf_085",
+        "ftp75city2_f_waf_090",
+        "ftp75city2_f_waf_095",
+        "wltp_f_iml_4mm",
+        "wltp_f_pic_085",
+        "wltp_f_pic_090",
+        "wltp_f_pic_095",
+        "wltp_f_pim_085",
+        "wltp_f_pim_090",
+        "wltp_f_pim_095",
+        "wltp_f_waf_085",
+        "wltp_f_waf_090",
+        "wltp_f_waf_095"
+      ],
+      "calibration_nominal": [
+        "wltp_NF_2"
+      ],
+      "calibration_fault_preonsets": [
+        "ftp75city2_f_pic_105",
+        "ftp75city2_f_pim_105",
+        "ftp75city2_f_waf_105",
+        "wltp_f_pic_105",
+        "wltp_f_pim_105",
+        "wltp_f_waf_105"
+      ],
+      "test_nominal": [
+        "wltp_NF"
+      ],
+      "test_faults": [
+        "ftp75city2_f_pic_110",
+        "ftp75city2_f_pic_115",
+        "ftp75city2_f_pim_110",
+        "ftp75city2_f_pim_115",
+        "ftp75city2_f_waf_110",
+        "ftp75city2_f_waf_115",
+        "wltp_f_iml_6mm",
+        "wltp_f_pic_110",
+        "wltp_f_pic_115",
+        "wltp_f_pim_110",
+        "wltp_f_pim_115",
+        "wltp_f_waf_110",
+        "wltp_f_waf_115"
+      ],
+      "calibration_fault_postonsets": "EXCLUDED",
+      "split_note": "Each source recording contributes to EXACTLY one partition; calibration fault files contribute only pre-onset signals."
+    },
+    {
+      "id": "LONO_3_wltp_NF_2",
+      "protocol": "fault_magnitude_holdout",
+      "train_nominal": [
+        "ftp75city2_NF"
+      ],
+      "train_faults": [
+        "ftp75city2_f_pic_085",
+        "ftp75city2_f_pic_090",
+        "ftp75city2_f_pic_095",
+        "ftp75city2_f_pim_085",
+        "ftp75city2_f_pim_090",
+        "ftp75city2_f_pim_095",
+        "ftp75city2_f_waf_085",
+        "ftp75city2_f_waf_090",
+        "ftp75city2_f_waf_095",
+        "wltp_f_iml_4mm",
+        "wltp_f_pic_085",
+        "wltp_f_pic_090",
+        "wltp_f_pic_095",
+        "wltp_f_pim_085",
+        "wltp_f_pim_090",
+        "wltp_f_pim_095",
+        "wltp_f_waf_085",
+        "wltp_f_waf_090",
+        "wltp_f_waf_095"
+      ],
+      "calibration_nominal": [
+        "wltp_NF"
+      ],
+      "calibration_fault_preonsets": [
+        "ftp75city2_f_pic_105",
+        "ftp75city2_f_pim_105",
+        "ftp75city2_f_waf_105",
+        "wltp_f_pic_105",
+        "wltp_f_pim_105",
+        "wltp_f_waf_105"
+      ],
+      "test_nominal": [
+        "wltp_NF_2"
+      ],
+      "test_faults": [
+        "ftp75city2_f_pic_110",
+        "ftp75city2_f_pic_115",
+        "ftp75city2_f_pim_110",
+        "ftp75city2_f_pim_115",
+        "ftp75city2_f_waf_110",
+        "ftp75city2_f_waf_115",
+        "wltp_f_iml_6mm",
+        "wltp_f_pic_110",
+        "wltp_f_pic_115",
+        "wltp_f_pim_110",
+        "wltp_f_pim_115",
+        "wltp_f_waf_110",
+        "wltp_f_waf_115"
+      ],
+      "calibration_fault_postonsets": "EXCLUDED",
+      "split_note": "Each source recording contributes to EXACTLY one partition; calibration fault files contribute only pre-onset signals."
+    },
+    {
+      "id": "CYCLE_WLTP_to_FTP75",
+      "protocol": "cycle_holdout",
+      "train_nominal": [
+        "wltp_NF"
+      ],
+      "train_faults": [
+        "wltp_f_iml_4mm",
+        "wltp_f_pic_085",
+        "wltp_f_pic_090",
+        "wltp_f_pic_095",
+        "wltp_f_pim_085",
+        "wltp_f_pim_090",
+        "wltp_f_pim_095",
+        "wltp_f_waf_085",
+        "wltp_f_waf_090",
+        "wltp_f_waf_095"
+      ],
+      "calibration_nominal": [
+        "wltp_NF_2"
+      ],
+      "calibration_fault_preonsets": [
+        "wltp_f_pic_105",
+        "wltp_f_pim_105",
+        "wltp_f_waf_105"
+      ],
+      "test_nominal": [
+        "ftp75city2_NF"
+      ],
+      "test_faults": [
+        "ftp75city2_f_pic_085",
+        "ftp75city2_f_pic_090",
+        "ftp75city2_f_pic_095",
+        "ftp75city2_f_pic_105",
+        "ftp75city2_f_pic_110",
+        "ftp75city2_f_pic_115",
+        "ftp75city2_f_pim_085",
+        "ftp75city2_f_pim_090",
+        "ftp75city2_f_pim_095",
+        "ftp75city2_f_pim_105",
+        "ftp75city2_f_pim_110",
+        "ftp75city2_f_pim_115",
+        "ftp75city2_f_waf_085",
+        "ftp75city2_f_waf_090",
+        "ftp75city2_f_waf_095",
+        "ftp75city2_f_waf_105",
+        "ftp75city2_f_waf_110",
+        "ftp75city2_f_waf_115"
+      ],
+      "calibration_fault_postonsets": "EXCLUDED",
+      "split_note": "All FTP fault magnitudes held out; WLTP 105 pre-onset calibration only. No FTP calibration signals."
+    }
+  ]
+}
